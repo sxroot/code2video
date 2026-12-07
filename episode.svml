@@ -1,0 +1,230 @@
+<?svml using="@hypit/markup@1"?>
+<video id="gazi-iphone-vs-android" title="iPhone vs Android – আসল রাজা কে? | Gazi Electronics Podcast" resolution="1920x1080" fps="30">
+  <meta>
+    <hosts left="sojib:male:team-android" right="neha:female:team-iphone" />
+    <audio master="/assets/aistudio/iPhone_vs_Android_220343153_627f60e7.mp3" ducking="-6dB" />
+  </meta>
+
+  <act id="1" title="01. Opening &amp; Podcast Identity" titleBn="সূচনা ও পরিচয় পর্ব" accent="#10B981">
+    <cue id="1" srt="00:00:00,096 --> 00:00:03,024" speaker="sojib" gesture="welcome_wave" emotion="confident" listener="playful" camera="wide_establishing" stage="studio_debate" transition="zoom_dissolve" broll="gazi_logo_green.png" anchors="Gazi Electronics" headline="GAZI ELECTRONICS" subline="Original Podcast Studio">
+      Hey guys, welcome to Gazi Electronics.
+    </cue>
+    <cue id="2" srt="00:00:03,240 --> 00:00:07,200" speaker="sojib" gesture="one_hand_explain" emotion="energetic" listener="confident" camera="two_shot_balanced" stage="studio_debate" transition="crossfade" anchors="super interesting topic" headline="SUPER INTERESTING TOPIC" subline="আজকের বিশেষ আয়োজন">
+      আজকে আমরা নিয়ে এসেছি একটা super interesting topic:
+    </cue>
+    <cue id="3" srt="00:00:07,416 --> 00:00:10,008" speaker="sojib" gesture="two_hand_emphasis" emotion="confident" listener="playful" camera="split_vs_battle" stage="studio_dof_cutout" transition="whip_pan" broll="iphone_hero_cutout.png" anchors="iPhone, Android" headline="iPhone vs Android" subline="আসল রাজা কে?">
+      iPhone versus Android.
+    </cue>
+    <cue id="4" srt="00:00:10,272 --> 00:00:15,312" speaker="sojib" gesture="point_self_chest" emotion="proud" listener="playful" camera="focus_sojib_left" stage="studio_debate" transition="cut" anchors="সজিব, team Android" headline="SOJIB · TEAM ANDROID" subline="Power, Customization &amp; Freedom">
+      আমি সজিব, obviously team Android side থেকে।
+    </cue>
+    <cue id="5" srt="00:00:15,504 --> 00:00:17,784" speaker="neha" gesture="point_self_chest" emotion="confident" listener="playful" camera="focus_neha_right" stage="studio_debate" transition="whip_pan" anchors="Neha, team iPhone" headline="NEHA · TEAM iPHONE" subline="Class, Simplicity &amp; Ecosystem">
+      And I'm Neha, and obviously team iPhone.
+    </cue>
+    <cue id="6" srt="00:00:18,000 --> 00:00:23,928" speaker="neha" gesture="graceful_present" emotion="playful" listener="surprised" camera="close_reaction_neha" stage="studio_debate" transition="cut" anchors="classy, afford" headline="CLASS &amp; EXCLUSIVITY" subline="Classy জিনিস সবাই afford করতে পারে না">
+      Because let's be honest, classy জিনিস সবাই afford করতে পারে না।
+    </cue>
+    <cue id="7" srt="00:00:24,800 --> 00:00:26,450" speaker="sojib" gesture="witty_smirk_lean" emotion="laughing" listener="playful" camera="close_reaction_sojib" stage="studio_debate" transition="whip_pan" anchors="attitude" headline="শুরুতেই ATTITUDE?" subline="Challenge Accepted">
+      শুরুতেই attitude?
+    </cue>
+    <cue id="8" srt="00:00:26,650 --> 00:00:28,560" speaker="sojib" gesture="one_hand_explain" emotion="confident" listener="confident" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="let's see" headline="LET'S SEE" subline="Head-to-Head Showdown">
+      Okay then, let's see
+    </cue>
+    <cue id="9" srt="00:00:28,776 --> 00:00:34,056" speaker="sojib" gesture="two_hand_emphasis" emotion="energetic" listener="playful" camera="split_vs_battle" stage="fullscreen_editorial" transition="zoom_dissolve" anchors="Android, iPhone" headline="ANDROID বনাম iPHONE" subline="আজকে কে জয়ী হয়?">
+      আজকে কে জয়ী হয়—Android না iPhone?
+    </cue>
+  </act>
+
+  <act id="2" title="02. Design &amp; Build Quality" titleBn="ডিজাইন ও বিল্ড কোয়ালিটি" accent="#38BDF8">
+    <cue id="10" srt="00:00:34,320 --> 00:00:39,768" speaker="neha" gesture="graceful_present" emotion="confident" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="whip_pan" broll="iphone_hero_cutout.png" anchors="iPhone, premium look, class, simplicity" headline="PREMIUM LOOK · CLASS · SIMPLICITY" subline="Surgical-Grade Titanium &amp; Matte Glass">
+      First of all, iPhone মানে premium look, class, simplicity—
+    </cue>
+    <cue id="11" srt="00:00:39,984 --> 00:00:43,536" speaker="neha" gesture="one_hand_explain" emotion="proud" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="cut" broll="iphone_hero_cutout.png" anchors="vibe" headline="ICONIC IN-HAND VIBE" subline="একবার হাতে নিলেই আলাদা Vibe">
+      আর একবার হাতে নিলেই আলাদা vibe.
+    </cue>
+    <cue id="12" srt="00:00:43,824 --> 00:00:47,760" speaker="sojib" gesture="witty_smirk_lean" emotion="skeptical" listener="playful" camera="focus_sojib_left" stage="studio_debate" transition="whip_pan" anchors="true, honestly, iPhone" headline="সব iPhone একরকম লাগে না?" subline="Design Silhouette Check">
+      হুম, true, but honestly সব iPhone একরকম লাগে না?
+    </cue>
+    <cue id="13" srt="00:00:47,976 --> 00:00:50,520" speaker="sojib" gesture="point_product_visual" emotion="playful" listener="skeptical" camera="focus_sojib_left" stage="studio_dof_cutout" transition="cut" broll="iphone_hero_cutout.png" anchors="Every year same look" headline="EVERY YEAR SAME LOOK" subline="2023 · 2024 · 2025 · 2026 Silhouette">
+      Every year same look.
+    </cue>
+    <cue id="14" srt="00:00:50,832 --> 00:00:54,240" speaker="sojib" gesture="one_hand_explain" emotion="confident" listener="confident" camera="focus_sojib_left" stage="studio_dof_cutout" transition="crossfade" broll="android_curved_cutout.png" anchors="Android, variety, boss" headline="ANDROID HARDWARE VARIETY" subline="Bold Engineering &amp; Form Factors">
+      Android-এ variety আছে, boss.
+    </cue>
+    <cue id="15" srt="00:00:54,480 --> 00:00:59,472" speaker="sojib" gesture="finger_count_beat" emotion="energetic" listener="surprised" camera="focus_sojib_left" stage="fullscreen_editorial" transition="cut" broll="android_leather_cutout.png" anchors="Curved display, color choice, glass finish, leather back" headline="CURVED DISPLAY · COLORS · GLASS · LEATHER BACK" subline="4 Distinct Flagship Finishes">
+      Curved display, color choice, glass finish, even leather back.
+    </cue>
+    <cue id="16" srt="00:00:59,688 --> 00:01:03,864" speaker="neha" gesture="graceful_present" emotion="confident" listener="skeptical" camera="close_reaction_neha" stage="studio_debate" transition="whip_pan" anchors="variety, class, Apple" headline="CLASS ALWAYS STAYS WITH APPLE" subline="Timeless Design Identity">
+      হ্যাঁ, variety তো আছে, but class always stays with Apple.
+    </cue>
+    <cue id="17" srt="00:01:04,128 --> 00:01:06,672" speaker="sojib" gesture="one_hand_explain" emotion="proud" listener="playful" camera="close_reaction_sojib" stage="studio_debate" transition="cut" anchors="freedom, Android" headline="FREEDOM LIVES ON ANDROID" subline="আর Freedom থাকে Android-এ">
+      আর freedom থাকে Android-এ।
+    </cue>
+  </act>
+
+  <act id="3" title="03. Display &amp; Performance" titleBn="ডিসপ্লে ও পারফরম্যান্স" accent="#10B981">
+    <cue id="18" srt="00:01:06,960 --> 00:01:11,880" speaker="neha" gesture="point_product_visual" emotion="confident" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="whip_pan" broll="chip_a20_pro.png" anchors="Performance, iPhone, unbeatable" headline="UNBEATABLE iPHONE PERFORMANCE" subline="Flagship Silicon Architecture">
+      Performance বললে iPhone is unbeatable.
+    </cue>
+    <cue id="19" srt="00:01:12,120 --> 00:01:16,992" speaker="neha" gesture="finger_count_beat" emotion="proud" listener="surprised" camera="focus_neha_right" stage="studio_dof_cutout" transition="cut" broll="chip_a20_pro.png" anchors="A20 Pro chip, smooth UI, zero lag" headline="A20 PRO CHIP · SMOOTH UI · ZERO LAG" subline="Hardware + iOS Frame Pacing">
+      A20 Pro chip, smooth UI, zero lag.
+    </cue>
+    <cue id="20" srt="00:01:17,184 --> 00:01:22,800" speaker="sojib" gesture="stop_wait_emphasis" emotion="energetic" listener="surprised" camera="focus_sojib_left" stage="studio_dof_cutout" transition="whip_pan" broll="chip_snapdragon_8_elite.png" anchors="Snapdragon 8 Elite Extreme Gen 6, Android" headline="SNAPDRAGON 8 ELITE EXTREME GEN 6" subline="Next-Generation Flagship Compute">
+      Wait, wait. Android now runs on Snapdragon 8 Elite Extreme Gen 6.
+    </cue>
+    <cue id="21" srt="00:01:22,992 --> 00:01:27,840" speaker="sojib" gesture="point_product_visual" emotion="energetic" listener="playful" camera="split_vs_battle" stage="fullscreen_editorial" transition="cut" broll="android_curved_cutout.png" anchors="144Hz AMOLED display, buttery smooth experience" headline="144Hz AMOLED DISPLAY" subline="Buttery Smooth Ultra-Low Latency Response">
+      144Hz AMOLED display, buttery smooth experience, bro.
+    </cue>
+    <cue id="22" srt="00:01:28,056 --> 00:01:33,192" speaker="sojib" gesture="one_hand_explain" emotion="proud" listener="skeptical" camera="focus_sojib_left" stage="fullscreen_editorial" transition="cut" broll="android_curved_cutout.png" anchors="customization, Icon, theme, everything your way" headline="ICON TO THEME · EVERYTHING YOUR WAY" subline="Live Launcher, Widgets &amp; Dynamic Color Engine">
+      আর customization? Icon থেকে theme, everything your way.
+    </cue>
+    <cue id="23" srt="00:01:33,432 --> 00:01:37,920" speaker="neha" gesture="one_hand_explain" emotion="confident" listener="skeptical" camera="focus_neha_right" stage="studio_debate" transition="whip_pan" anchors="optimization, specs" headline="OPTIMIZATION &gt; RAW SPECS" subline="Sustained Real-World Efficiency">
+      But optimization matters more than specs.
+    </cue>
+    <cue id="24" srt="00:01:38,232 --> 00:01:42,168" speaker="neha" gesture="graceful_present" emotion="proud" listener="confident" camera="focus_neha_right" stage="studio_debate" transition="cut" anchors="iPhone never lags, years" headline="iPHONE NEVER LAGS — EVEN AFTER YEARS" subline="Multi-Year Frame Consistency">
+      iPhone never lags, even after years.
+    </cue>
+    <cue id="25" srt="00:01:42,384 --> 00:01:46,368" speaker="sojib" gesture="one_hand_explain" emotion="confident" listener="playful" camera="two_shot_balanced" stage="studio_debate" transition="crossfade" anchors="Android, total control" headline="TOTAL SYSTEM CONTROL" subline="Power User Freedom">
+      True, but Android gives you total control.
+    </cue>
+    <cue id="26" srt="00:01:46,560 --> 00:01:48,960" speaker="sojib" gesture="two_hand_emphasis" emotion="proud" listener="playful" camera="close_reaction_sojib" stage="studio_debate" transition="cut" anchors="phone, rules" headline="তোমার PHONE, তোমার RULES" subline="Complete User Ownership">
+      তোমার phone, তোমার rules.
+    </cue>
+  </act>
+
+  <act id="4" title="04. Camera Battle" titleBn="ক্যামেরা যুদ্ধ: ন্যাচারাল বনাম ডিটেইলস" accent="#10B981">
+    <cue id="27" srt="00:01:49,344 --> 00:01:52,992" speaker="neha" gesture="graceful_present" emotion="confident" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="whip_pan" broll="iphone_hero_cutout.png" anchors="Camera" headline="FLAGSHIP CAMERA OPTICS" subline="Pro Sensor &amp; Computational Pipeline">
+      Camera নিয়ে কিছু বলারই নাই।
+    </cue>
+    <cue id="28" srt="00:01:53,304 --> 00:01:57,024" speaker="neha" gesture="point_product_visual" emotion="proud" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="cut" broll="iphone_hero_cutout.png" anchors="iPhone shots, natural" headline="ALWAYS NATURAL SKIN TONES" subline="Authentic Color Science &amp; HDR Balance">
+      iPhone shots always look natural.
+    </cue>
+    <cue id="29" srt="00:01:57,288 --> 00:01:59,064" speaker="neha" gesture="camera_frame_hands" emotion="energetic" listener="surprised" camera="focus_neha_right" stage="fullscreen_editorial" transition="cut" broll="iphone_hero_cutout.png" anchors="Cinematic mode, next level" headline="CINEMATIC MODE · NEXT LEVEL" subline="Rack Focus Depth-of-Field at f/1.78">
+      Cinematic mode-টা next level.
+    </cue>
+    <cue id="30" srt="00:01:59,280 --> 00:02:05,424" speaker="sojib" gesture="finger_count_beat" emotion="energetic" listener="surprised" camera="focus_sojib_left" stage="fullscreen_editorial" transition="whip_pan" broll="camera_periscope_lens.png" anchors="Pixel, Samsung, AI camera, night mode, periscope zoom" headline="PIXEL · SAMSUNG · AI CAMERA · NIGHT MODE · PERISCOPE ZOOM" subline="1x → 10x → 100x Optical Telephoto Reach">
+      Come on! Pixel, Samsung, AI camera, night mode, periscope zoom—
+    </cue>
+    <cue id="31" srt="00:02:05,616 --> 00:02:08,856" speaker="sojib" gesture="point_product_visual" emotion="confident" listener="skeptical" camera="focus_sojib_left" stage="studio_dof_cutout" transition="cut" broll="camera_periscope_lens.png" anchors="iPhone, come close" headline="iPHONE CAN'T EVEN COME CLOSE" subline="Extreme Periscope Optics">
+      iPhone can't even come close.
+    </cue>
+    <cue id="32" srt="00:02:09,528 --> 00:02:13,176" speaker="neha" gesture="point_product_visual" emotion="confident" listener="skeptical" camera="split_vs_battle" stage="fullscreen_editorial" transition="whip_pan" anchors="iPhone photo, realistic" headline="REALISTIC PHOTO VS OVERSHARPENED?" subline="Side-by-Side Optical Loupe Inspection">
+      But iPhone photo looks realistic.
+    </cue>
+    <cue id="33" srt="00:02:13,368 --> 00:02:16,992" speaker="neha" gesture="one_hand_explain" emotion="playful" listener="laughing" camera="focus_neha_right" stage="studio_debate" transition="cut" anchors="Android, oversharp" headline="ANDROID একটু OVERSHARP করে দেয়" subline="Micro-Contrast Debate">
+      Android একটু oversharp করে দেয়।
+    </cue>
+    <cue id="34" srt="00:02:17,232 --> 00:02:19,128" speaker="sojib" gesture="witty_smirk_lean" emotion="playful" listener="laughing" camera="close_reaction_sojib" stage="studio_debate" transition="whip_pan" anchors="details, baby" headline="THAT'S CALLED DETAILS, BABY." subline="200MP Ultra-Resolved Texture">
+      That's called details, baby.
+    </cue>
+    <cue id="35" srt="00:02:19,368 --> 00:02:23,400" speaker="neha" gesture="humorous_eyeroll_laugh" emotion="laughing" listener="laughing" camera="close_reaction_neha" stage="studio_debate" transition="whip_pan" anchors="details, beauty" headline="তুমি DETAILS দেখো, আমরা BEAUTY দেখি" subline="Details vs. Beauty">
+      তুমি details দেখো, আমরা beauty দেখি।
+    </cue>
+  </act>
+
+  <act id="5" title="05. Battery &amp; Charging" titleBn="ব্যাটারি হেলথ ও ফাস্ট চার্জিং" accent="#10B981">
+    <cue id="36" srt="00:02:23,616 --> 00:02:25,368" speaker="neha" gesture="one_hand_explain" emotion="confident" listener="confident" camera="two_shot_balanced" stage="studio_debate" transition="crossfade" anchors="battery life" headline="BATTERY LIFE &amp; CHARGING" subline="Longevity vs. Hyper-Wattage">
+      Okay, battery life.
+    </cue>
+    <cue id="37" srt="00:02:25,560 --> 00:02:29,136" speaker="neha" gesture="graceful_present" emotion="proud" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="cut" broll="iphone_hero_cutout.png" anchors="iPhone battery health, long-term, safe charging" headline="LONG-TERM BATTERY HEALTH &amp; SAFE CHARGING" subline="Intelligent Thermal &amp; Cycle Protection">
+      iPhone battery health থাকে long-term, আর safe charging.
+    </cue>
+    <cue id="38" srt="00:02:29,328 --> 00:02:31,560" speaker="sojib" gesture="witty_smirk_lean" emotion="energetic" listener="surprised" camera="focus_sojib_left" stage="studio_debate" transition="whip_pan" anchors="Android users, charge" headline="ANDROID USERS DON'T WAIT HOURS" subline="Ultra-Fast Flash Charging">
+      Android users don't wait hours to charge.
+    </cue>
+    <cue id="39" srt="00:02:31,752 --> 00:02:34,800" speaker="sojib" gesture="point_product_visual" emotion="energetic" listener="surprised" camera="split_vs_battle" stage="fullscreen_editorial" transition="cut" broll="usb_c_supercharger.png" anchors="100 watt, 120 watt, full charge" headline="100W · 120W — ২০ মিনিটে FULL CHARGE" subline="0% → 100% High-Velocity Power Delivery">
+      100 watt, 120 watt—২০ মিনিটে full charge.
+    </cue>
+    <cue id="40" srt="00:02:34,992 --> 00:02:37,920" speaker="sojib" gesture="one_hand_explain" emotion="confident" listener="playful" camera="focus_sojib_left" stage="studio_dof_cutout" transition="cut" broll="usb_c_supercharger.png" anchors="Type-C, universal plug" headline="USB TYPE-C · UNIVERSAL PLUG" subline="One Cable for Every Device">
+      আর Type-C তো আছেই, universal plug.
+    </cue>
+    <cue id="41" srt="00:02:38,112 --> 00:02:41,520" speaker="neha" gesture="one_hand_explain" emotion="confident" listener="confident" camera="focus_neha_right" stage="studio_debate" transition="whip_pan" anchors="iPhone, whole day smooth, no heating issues" headline="WHOLE DAY SMOOTH · NO HEATING ISSUES" subline="Cool Sustained Efficiency">
+      Still, iPhone runs whole day smooth, no heating issues.
+    </cue>
+    <cue id="42" srt="00:02:41,712 --> 00:02:44,400" speaker="sojib" gesture="two_hand_emphasis" emotion="proud" listener="playful" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="power, speed" headline="POWER + SPEED — দুইটাই চাই" subline="Zero Compromise Performance">
+      True, but আমরা power আর speed দুইটাই চাই।
+    </cue>
+  </act>
+
+  <act id="6" title="06. Software &amp; Ecosystem" titleBn="সফটওয়্যার ও ইকোসিস্টেম" accent="#38BDF8">
+    <cue id="43" srt="00:02:44,592 --> 00:02:46,824" speaker="neha" gesture="graceful_present" emotion="proud" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="whip_pan" broll="apple_ecosystem_devices.png" anchors="Apple ecosystem, unbeatable" headline="APPLE ECOSYSTEM IS UNBEATABLE" subline="Seamless Multi-Device Continuity">
+      Apple ecosystem is unbeatable.
+    </cue>
+    <cue id="44" srt="00:02:47,016 --> 00:02:50,352" speaker="neha" gesture="finger_count_beat" emotion="confident" listener="confident" camera="focus_neha_right" stage="fullscreen_editorial" transition="cut" broll="apple_ecosystem_devices.png" anchors="iPhone, MacBook, AirPods, sync" headline="iPHONE · MACBOOK · AIRPODS — EFFORTLESS SYNC" subline="Instant Handoff &amp; Universal Clipboard">
+      iPhone, MacBook, AirPods—সব একসাথে sync হয় effortlessly.
+    </cue>
+    <cue id="45" srt="00:02:50,544 --> 00:02:52,944" speaker="neha" gesture="one_hand_explain" emotion="playful" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="cut" broll="apple_ecosystem_devices.png" anchors="AirDrop, iMessage, FaceTime, pure luxury" headline="AIRDROP · iMESSAGE · FACETIME" subline="Pure Ecosystem Luxury">
+      AirDrop, iMessage, FaceTime—pure luxury.
+    </cue>
+    <cue id="46" srt="00:02:53,184 --> 00:02:55,200" speaker="sojib" gesture="one_hand_explain" emotion="energetic" listener="playful" camera="focus_sojib_left" stage="studio_debate" transition="whip_pan" anchors="Android, freedom" headline="ANDROID মানে FREEDOM, ভাই" subline="Open Cross-Platform Architecture">
+      But Android মানে freedom, ভাই।
+    </cue>
+    <cue id="47" srt="00:02:55,392 --> 00:02:59,400" speaker="sojib" gesture="point_product_visual" emotion="confident" listener="confident" camera="split_vs_battle" stage="fullscreen_editorial" transition="cut" broll="google_ecosystem_devices.png" anchors="file, customize" headline="যেকোনো ফোনে FILE SHARE · FULL CUSTOMIZE" subline="Universal Cross-Device Transfer">
+      আমি চাইলে যেকোনো ফোনে file পাঠাতে পারি, customize করতে পারি,
+    </cue>
+    <cue id="48" srt="00:02:59,592 --> 00:03:01,872" speaker="sojib" gesture="two_hand_emphasis" emotion="proud" listener="playful" camera="focus_sojib_left" stage="studio_dof_cutout" transition="cut" broll="google_ecosystem_devices.png" anchors="Google ecosystem, everywhere" headline="GOOGLE ECOSYSTEM EVERYWHERE" subline="Connected Across Every OS &amp; Screen">
+      আর Google ecosystem তো everywhere.
+    </cue>
+    <cue id="49" srt="00:03:02,064 --> 00:03:04,704" speaker="neha" gesture="witty_smirk_lean" emotion="playful" listener="laughing" camera="close_reaction_neha" stage="studio_debate" transition="whip_pan" anchors="iPhone, premium overall" headline="iPHONE LOOKS MORE PREMIUM OVERALL" subline="Signature Craftsmanship">
+      But admit it, iPhone looks more premium overall.
+    </cue>
+    <cue id="50" srt="00:03:04,896 --> 00:03:07,656" speaker="sojib" gesture="one_hand_explain" emotion="laughing" listener="playful" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="Android, satisfying" headline="দেখতে সুন্দর · কিন্তু ANDROID SATISFYING" subline="Aesthetics vs. Daily Satisfaction">
+      হ্যাঁ, দেখতে সুন্দর, but Android ব্যবহার করা satisfying.
+    </cue>
+  </act>
+
+  <act id="7" title="07. Price &amp; Value" titleBn="দাম, রিসেল ভ্যালু ও স্বাধীনতা" accent="#10B981">
+    <cue id="51" srt="00:03:07,848 --> 00:03:09,696" speaker="neha" gesture="one_hand_explain" emotion="confident" listener="skeptical" camera="focus_neha_right" stage="studio_dof_cutout" transition="whip_pan" broll="iphone_hero_cutout.png" anchors="iPhone, worth it" headline="iPHONE দামি, BUT WORTH IT" subline="Long-Term Flagship Investment">
+      iPhone দামি, but worth it.
+    </cue>
+    <cue id="52" srt="00:03:09,888 --> 00:03:13,584" speaker="neha" gesture="finger_count_beat" emotion="proud" listener="confident" camera="focus_neha_right" stage="fullscreen_editorial" transition="cut" broll="iphone_hero_cutout.png" anchors="Long updates, smooth performance, resale value" headline="LONG UPDATES · SMOOTH PERFORMANCE · RESALE VALUE" subline="Industry-Leading Retained Value">
+      Long updates, smooth performance, resale value—সব একসাথে পাবে।
+    </cue>
+    <cue id="53" srt="00:03:13,776 --> 00:03:16,320" speaker="sojib" gesture="point_product_visual" emotion="energetic" listener="skeptical" camera="focus_sojib_left" stage="studio_dof_cutout" transition="whip_pan" broll="android_curved_cutout.png" anchors="Android, more features, less price" headline="MORE FEATURES AT LESS PRICE" subline="Maximum Innovation Per Taka">
+      But Android gives more features at less price.
+    </cue>
+    <cue id="54" srt="00:03:16,512 --> 00:03:19,224" speaker="sojib" gesture="one_hand_explain" emotion="confident" listener="playful" camera="split_vs_battle" stage="fullscreen_editorial" transition="cut" broll="android_curved_cutout.png" anchors="Budget, flagship" headline="BUDGET থেকে FLAGSHIP — সব বাজেটের সেরা" subline="A Phone for Every User Tier">
+      Budget থেকে flagship, সব বাজেটের জন্য কিছু না কিছু আছে।
+    </cue>
+    <cue id="55" srt="00:03:19,488 --> 00:03:21,504" speaker="neha" gesture="point_self_chest" emotion="proud" listener="playful" camera="close_reaction_neha" stage="studio_debate" transition="whip_pan" anchors="iPhone, feels special" headline="OWNING AN iPHONE FEELS SPECIAL" subline="Unmistakable Flagship Experience">
+      But still, owning an iPhone feels special.
+    </cue>
+    <cue id="56" srt="00:03:21,696 --> 00:03:25,344" speaker="sojib" gesture="point_self_chest" emotion="proud" listener="surprised" camera="close_reaction_sojib" stage="fullscreen_editorial" transition="whip_pan" anchors="Android, I control my phone, not Apple" headline="&quot;I CONTROL MY PHONE, NOT APPLE.&quot;" subline="True User Freedom &amp; Autonomy">
+      আর Android use করলে মনে হয়, I control my phone, not Apple.
+    </cue>
+  </act>
+
+  <act id="8" title="08. Fun Challenge: Phone Swap" titleBn="ফান চ্যালেঞ্জ: ফোন অদলবদল" accent="#10B981">
+    <cue id="57" srt="00:03:25,536 --> 00:03:27,504" speaker="neha" gesture="one_hand_explain" emotion="playful" listener="surprised" camera="two_shot_balanced" stage="studio_debate" transition="whip_pan" anchors="switch phones for a day" headline="LET'S SWITCH PHONES FOR A DAY!" subline="24-Hour Host Challenge">
+      Okay, idea: let's switch phones for a day.
+    </cue>
+    <cue id="58" srt="00:03:27,720 --> 00:03:29,856" speaker="neha" gesture="swap_phone_reach" emotion="playful" listener="laughing" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="iPhone, Android" headline="SOJIB GETS iPHONE  ⇄  NEHA GETS ANDROID" subline="Live Studio Phone Swap">
+      তুমি আমার iPhone use করো, আমি তোমার Android.
+    </cue>
+    <cue id="59" srt="00:03:30,072 --> 00:03:33,216" speaker="sojib" gesture="witty_smirk_lean" emotion="laughing" listener="laughing" camera="close_reaction_sojib" stage="studio_debate" transition="whip_pan" anchors="Deal, charger" headline="তুমি CHARGER খুঁজে বের করতে পারবা না!" subline="Missing In-Box Charger Joke">
+      Deal. কিন্তু দেখবা, তুমি charger খুঁজে বের করতে পারবা না।
+    </cue>
+    <cue id="60" srt="00:03:33,408 --> 00:03:34,968" speaker="neha" gesture="humorous_eyeroll_laugh" emotion="laughing" listener="laughing" camera="close_reaction_neha" stage="studio_debate" transition="whip_pan" anchors="AirDrop" headline="আর তুমি AIRDROP খুঁজে পাবে না!" subline="Missing AirDrop Clapback">
+      আর তুমি AirDrop খুঁজে পাবে না।
+    </cue>
+    <cue id="61" srt="00:03:35,184 --> 00:03:36,864" speaker="sojib" gesture="witty_smirk_lean" emotion="playful" listener="playful" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="give up" headline="কে আগে GIVE UP করে?" subline="The Ultimate 24-Hour Test">
+      Let's see কে আগে give up করে।
+    </cue>
+  </act>
+
+  <act id="9" title="09. Final Verdict &amp; Audience CTA" titleBn="শেষ রায় ও কমেন্ট চ্যালেঞ্জ" accent="#10B981">
+    <cue id="62" srt="00:03:37,056 --> 00:03:39,696" speaker="neha" gesture="graceful_present" emotion="proud" listener="confident" camera="two_shot_balanced" stage="studio_debate" transition="crossfade" anchors="iPhone wins, perfection" headline="iPHONE WINS · PERFECTION HAS NO ALTERNATIVE" subline="Neha · Team #iPhone">
+      So, I still believe iPhone wins, because perfection has no alternative.
+    </cue>
+    <cue id="63" srt="00:03:39,936 --> 00:03:41,760" speaker="sojib" gesture="two_hand_emphasis" emotion="proud" listener="confident" camera="two_shot_balanced" stage="studio_debate" transition="cut" anchors="Android wins, freedom, limit" headline="ANDROID WINS · FREEDOM HAS NO LIMIT" subline="Sojib · Team #Android">
+      আর আমি বলবো Android wins, কারণ freedom-এর কোনো limit নাই।
+    </cue>
+    <cue id="64" srt="00:03:42,000 --> 00:03:43,200" speaker="neha" gesture="audience_cta_open" emotion="playful" listener="playful" camera="outro_wide" stage="studio_debate" transition="zoom_dissolve" anchors="Comment, #iPhone, #Android" headline="COMMENT BELOW: #iPhone না #Android?" subline="তুমি কোন Side-এ?">
+      Comment করে বলো তুমি কোন side-এ: #iPhone না #Android?
+    </cue>
+    <cue id="65" srt="00:03:43,200 --> 00:03:43,680" speaker="sojib" gesture="witty_smirk_lean" emotion="laughing" listener="laughing" camera="outro_wide" stage="studio_debate" transition="cut" broll="gazi_logo_green.png" anchors="#Android" headline="না #ANDROID! · GAZI ELECTRONICS" subline="Gazi Electronics Official Podcast">
+      না #Android!
+    </cue>
+  </act>
+
+</video>

@@ -1,0 +1,259 @@
+1
+00:00:00,261 --> 00:00:02,415
+[Sojib]: Hey guys, welcome to Gazi Electronics.
+
+2
+00:00:02,755 --> 00:00:05,342
+[Sojib]: আজকে আমরা নিয়ে এসেছি একটা super interesting topic:
+
+3
+00:00:05,430 --> 00:00:06,978
+[Sojib]: iPhone versus Android.
+
+4
+00:00:07,467 --> 00:00:10,028
+[Sojib]: আমি সজিব, obviously team Android side থেকে।
+
+5
+00:00:10,654 --> 00:00:13,681
+[Neha]: And I'm Neha, and obviously team iPhone.
+
+6
+00:00:14,390 --> 00:00:17,832
+[Neha]: Because let's be honest, classy জিনিস সবাই afford করতে পারে না।
+
+7
+00:00:19,178 --> 00:00:20,347
+[Sojib]: শুরুতেই attitude?
+
+8
+00:00:20,367 --> 00:00:21,699
+[Sojib]: Okay then, let's see
+
+9
+00:00:21,719 --> 00:00:24,762
+[Sojib]: আজকে কে জয়ী হয়—Android না iPhone?
+
+10
+00:00:25,595 --> 00:00:29,898
+[Neha]: First of all, iPhone মানে premium look, class, simplicity—
+
+11
+00:00:30,270 --> 00:00:32,090
+[Neha]: আর একবার হাতে নিলেই আলাদা vibe.
+
+12
+00:00:32,585 --> 00:00:35,912
+[Sojib]: হুম, true, but honestly সব iPhone একরকম লাগে না?
+
+13
+00:00:36,128 --> 00:00:37,564
+[Sojib]: Every year same look.
+
+14
+00:00:37,996 --> 00:00:39,341
+[Sojib]: Android-এ variety আছে, boss.
+
+15
+00:00:39,685 --> 00:00:43,914
+[Sojib]: Curved display, color choice, glass finish, even leather back.
+
+16
+00:00:45,292 --> 00:00:48,888
+[Neha]: হ্যাঁ, variety তো আছে, but class always stays with Apple.
+
+17
+00:00:49,276 --> 00:00:50,762
+[Sojib]: আর freedom থাকে Android-এ।
+
+18
+00:00:51,241 --> 00:00:54,333
+[Neha]: Performance বললে iPhone is unbeatable.
+
+19
+00:00:54,605 --> 00:00:58,314
+[Neha]: A20 Pro chip, smooth UI, zero lag.
+
+20
+00:00:58,914 --> 00:01:03,927
+[Sojib]: Wait, wait. Android now runs on Snapdragon 8 Elite Extreme Gen 6.
+
+21
+00:01:04,537 --> 00:01:09,004
+[Sojib]: 144Hz AMOLED display, buttery smooth experience, bro.
+
+22
+00:01:09,544 --> 00:01:13,699
+[Sojib]: আর customization? Icon থেকে theme, everything your way.
+
+23
+00:01:14,327 --> 00:01:16,994
+[Neha]: But optimization matters more than specs.
+
+24
+00:01:17,593 --> 00:01:20,129
+[Neha]: iPhone never lags, even after years.
+
+25
+00:01:21,326 --> 00:01:23,906
+[Sojib]: True, but Android gives you total control.
+
+26
+00:01:24,424 --> 00:01:26,185
+[Sojib]: তোমার phone, তোমার rules.
+
+27
+00:01:26,817 --> 00:01:28,556
+[Neha]: Camera নিয়ে কিছু বলারই নাই।
+
+28
+00:01:28,934 --> 00:01:30,963
+[Neha]: iPhone shots always look natural.
+
+29
+00:01:31,452 --> 00:01:33,200
+[Neha]: Cinematic mode-টা next level.
+
+30
+00:01:33,711 --> 00:01:39,445
+[Sojib]: Come on! Pixel, Samsung, AI camera, night mode, periscope zoom—
+
+31
+00:01:39,889 --> 00:01:41,131
+[Sojib]: iPhone can't even come close.
+
+32
+00:01:41,808 --> 00:01:43,961
+[Neha]: But iPhone photo looks realistic.
+
+33
+00:01:44,359 --> 00:01:46,286
+[Neha]: Android একটু oversharp করে দেয়।
+
+34
+00:01:47,550 --> 00:01:49,151
+[Sojib]: That's called details, baby.
+
+35
+00:01:50,715 --> 00:01:53,211
+[Neha]: তুমি details দেখো, আমরা beauty দেখি।
+
+36
+00:01:53,894 --> 00:01:55,205
+[Neha]: Okay, battery life.
+
+37
+00:01:55,717 --> 00:01:59,054
+[Neha]: iPhone battery health থাকে long-term, আর safe charging.
+
+38
+00:02:00,022 --> 00:02:02,291
+[Sojib]: Android users don't wait hours to charge.
+
+39
+00:02:02,692 --> 00:02:06,014
+[Sojib]: 100 watt, 120 watt—২০ মিনিটে full charge.
+
+40
+00:02:06,403 --> 00:02:08,928
+[Sojib]: আর Type-C তো আছেই, universal plug.
+
+41
+00:02:09,518 --> 00:02:13,136
+[Neha]: Still, iPhone runs whole day smooth, no heating issues.
+
+42
+00:02:13,780 --> 00:02:16,983
+[Sojib]: True, but আমরা power আর speed দুইটাই চাই।
+
+43
+00:02:17,503 --> 00:02:19,232
+[Neha]: Apple ecosystem is unbeatable.
+
+44
+00:02:19,659 --> 00:02:23,601
+[Neha]: iPhone, MacBook, AirPods—সব একসাথে sync হয় effortlessly.
+
+45
+00:02:24,042 --> 00:02:27,003
+[Neha]: AirDrop, iMessage, FaceTime—pure luxury.
+
+46
+00:02:27,698 --> 00:02:29,417
+[Sojib]: But Android মানে freedom, ভাই।
+
+47
+00:02:29,771 --> 00:02:32,893
+[Sojib]: আমি চাইলে যেকোনো ফোনে file পাঠাতে পারি, customize করতে পারি,
+
+48
+00:02:33,227 --> 00:02:35,526
+[Sojib]: আর Google ecosystem তো everywhere.
+
+49
+00:02:35,840 --> 00:02:39,329
+[Neha]: But admit it, iPhone looks more premium overall.
+
+50
+00:02:40,739 --> 00:02:44,404
+[Sojib]: হ্যাঁ, দেখতে সুন্দর, but Android ব্যবহার করা satisfying.
+
+51
+00:02:45,257 --> 00:02:47,279
+[Neha]: iPhone দামি, but worth it.
+
+52
+00:02:47,523 --> 00:02:52,980
+[Neha]: Long updates, smooth performance, resale value—সব একসাথে পাবে।
+
+53
+00:02:53,933 --> 00:02:56,345
+[Sojib]: But Android gives more features at less price.
+
+54
+00:02:56,495 --> 00:02:59,900
+[Sojib]: Budget থেকে flagship, সব বাজেটের জন্য কিছু না কিছু আছে।
+
+55
+00:03:00,865 --> 00:03:03,753
+[Neha]: But still, owning an iPhone feels special.
+
+56
+00:03:04,455 --> 00:03:08,419
+[Sojib]: আর Android use করলে মনে হয়, I control my phone, not Apple.
+
+57
+00:03:09,235 --> 00:03:11,808
+[Neha]: Okay, idea: let's switch phones for a day.
+
+58
+00:03:12,126 --> 00:03:14,733
+[Neha]: তুমি আমার iPhone use করো, আমি তোমার Android.
+
+59
+00:03:15,980 --> 00:03:19,294
+[Sojib]: Deal. কিন্তু দেখবা, তুমি charger খুঁজে বের করতে পারবা না।
+
+60
+00:03:21,011 --> 00:03:22,748
+[Neha]: আর তুমি AirDrop খুঁজে পাবে না।
+
+61
+00:03:23,825 --> 00:03:25,188
+[Sojib]: Let's see কে আগে give up করে।
+
+62
+00:03:26,791 --> 00:03:32,682
+[Neha]: So, I still believe iPhone wins, because perfection has no alternative.
+
+63
+00:03:33,291 --> 00:03:36,887
+[Sojib]: আর আমি বলবো Android wins, কারণ freedom-এর কোনো limit নাই।
+
+64
+00:03:38,035 --> 00:03:42,191
+[Neha]: Comment করে বলো তুমি কোন side-এ: #iPhone না #Android?
+
+65
+00:03:42,764 --> 00:03:43,750
+[Sojib]: না #Android!

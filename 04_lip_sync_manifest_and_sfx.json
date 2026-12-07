@@ -1,0 +1,5941 @@
+{
+  "project": "iPhone vs Android – আসল রাজা কে? | Gazi Electronics Podcast",
+  "generatedAt": "2026-12-07T00:59:35.789Z",
+  "totalCues": 65,
+  "speakerSummary": {
+    "sojib": {
+      "displayName": "Sojib",
+      "gender": "male",
+      "team": "Team Android",
+      "position": "left",
+      "cueCount": 35
+    },
+    "neha": {
+      "displayName": "Neha",
+      "gender": "female",
+      "team": "Team iPhone",
+      "position": "right",
+      "cueCount": 30
+    }
+  },
+  "lipSyncPolicy": {
+    "strictSpeakerIsolation": true,
+    "listenerMouthAlwaysClosed": true,
+    "interCuePauseBothMouthsClosed": true
+  },
+  "acts": [
+    {
+      "actId": 1,
+      "titleEn": "01. Opening & Podcast Identity",
+      "titleBn": "সূচনা ও পরিচয় পর্ব",
+      "startCue": 1,
+      "endCue": 9,
+      "startTimeMs": 0,
+      "endTimeMs": 25595,
+      "srtStartTimeMs": 96,
+      "srtEndTimeMs": 34056,
+      "accentColor": "#10B981",
+      "summary": "Gazi Electronics physical green studio reveal, Sojib & Neha introductions, and opening challenge."
+    },
+    {
+      "actId": 2,
+      "titleEn": "02. Design & Build Quality",
+      "titleBn": "ডিজাইন ও বিল্ড কোয়ালিটি",
+      "startCue": 10,
+      "endCue": 17,
+      "startTimeMs": 25595,
+      "endTimeMs": 51241,
+      "srtStartTimeMs": 34320,
+      "srtEndTimeMs": 66672,
+      "accentColor": "#38BDF8",
+      "summary": "Cinematic iPhone titanium cutout & light sweep vs Android curved display, colorways, glass, and vegan leather."
+    },
+    {
+      "actId": 3,
+      "titleEn": "03. Display & Performance",
+      "titleBn": "ডিসপ্লে ও পারফরম্যান্স",
+      "startCue": 18,
+      "endCue": 26,
+      "startTimeMs": 51241,
+      "endTimeMs": 86817,
+      "srtStartTimeMs": 66960,
+      "srtEndTimeMs": 108960,
+      "accentColor": "#10B981",
+      "summary": "A20 Pro chip and multi-year optimization vs Snapdragon 8 Elite Extreme Gen 6, 144Hz AMOLED, and UI customization."
+    },
+    {
+      "actId": 4,
+      "titleEn": "04. Camera Battle",
+      "titleBn": "ক্যামেরা যুদ্ধ: ন্যাচারাল বনাম ডিটেইলস",
+      "startCue": 27,
+      "endCue": 35,
+      "startTimeMs": 86817,
+      "endTimeMs": 113894,
+      "srtStartTimeMs": 109344,
+      "srtEndTimeMs": 143400,
+      "accentColor": "#10B981",
+      "summary": "Natural skin tones and Cinematic Mode vs Pixel/Samsung AI camera, Night Mode, Periscope Zoom, and \"details, baby!\""
+    },
+    {
+      "actId": 5,
+      "titleEn": "05. Battery & Charging",
+      "titleBn": "ব্যাটারি হেলথ ও ফাস্ট চার্জিং",
+      "startCue": 36,
+      "endCue": 42,
+      "startTimeMs": 113894,
+      "endTimeMs": 137503,
+      "srtStartTimeMs": 143616,
+      "srtEndTimeMs": 164400,
+      "accentColor": "#10B981",
+      "summary": "Long-term battery health and thermal stability vs 100W/120W 20-minute full charge and universal USB Type-C."
+    },
+    {
+      "actId": 6,
+      "titleEn": "06. Software & Ecosystem",
+      "titleBn": "সফটওয়্যার ও ইকোসিস্টেম",
+      "startCue": 43,
+      "endCue": 50,
+      "startTimeMs": 137503,
+      "endTimeMs": 165257,
+      "srtStartTimeMs": 164592,
+      "srtEndTimeMs": 187656,
+      "accentColor": "#38BDF8",
+      "summary": "MacBook, AirPods, AirDrop, iMessage & FaceTime luxury sync vs Android universal file-sharing freedom and Google everywhere."
+    },
+    {
+      "actId": 7,
+      "titleEn": "07. Price & Value",
+      "titleBn": "দাম, রিসেল ভ্যালু ও স্বাধীনতা",
+      "startCue": 51,
+      "endCue": 56,
+      "startTimeMs": 165257,
+      "endTimeMs": 189235,
+      "srtStartTimeMs": 187848,
+      "srtEndTimeMs": 205344,
+      "accentColor": "#10B981",
+      "summary": "Long updates and high resale value vs Budget-to-Flagship choices and \"I control my phone, not Apple.\""
+    },
+    {
+      "actId": 8,
+      "titleEn": "08. Fun Challenge: Phone Swap",
+      "titleBn": "ফান চ্যালেঞ্জ: ফোন অদলবদল",
+      "startCue": 57,
+      "endCue": 61,
+      "startTimeMs": 189235,
+      "endTimeMs": 206791,
+      "srtStartTimeMs": 205536,
+      "srtEndTimeMs": 216864,
+      "accentColor": "#10B981",
+      "summary": "Hosts swap devices across the desk—Neha holds Android searching for a charger while Sojib holds iPhone searching for AirDrop."
+    },
+    {
+      "actId": 9,
+      "titleEn": "09. Final Verdict & Audience CTA",
+      "titleBn": "শেষ রায় ও কমেন্ট চ্যালেঞ্জ",
+      "startCue": 62,
+      "endCue": 65,
+      "startTimeMs": 206791,
+      "endTimeMs": 224016,
+      "srtStartTimeMs": 217056,
+      "srtEndTimeMs": 223680,
+      "accentColor": "#10B981",
+      "summary": "Both hosts face the audience for the final #iPhone vs #Android vote and Gazi Electronics studio sign-off."
+    }
+  ],
+  "cues": [
+    {
+      "cueId": 1,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 261,
+        "endMs": 2415,
+        "startSrt": "00:00:00,261",
+        "endSrt": "00:00:02,415"
+      },
+      "originalSrtWindow": {
+        "startMs": 96,
+        "endMs": 3024,
+        "startRaw": "00:00:00,096",
+        "endRaw": "00:00:03,024"
+      },
+      "text": "Hey guys, welcome to Gazi Electronics.",
+      "speakerPrefixedText": "[Sojib]: Hey guys, welcome to Gazi Electronics.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "welcome_wave",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "wide_establishing",
+      "stagingMode": "studio_debate",
+      "customPngAsset": "gazi_logo_green.png",
+      "performanceNote": "Relaxed shoulders, natural welcome hand raise, warm smile and head nod on \"Gazi Electronics\".",
+      "listenerNote": "Neha sits poised with a warm welcoming smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Hey",
+          "startMs": 261,
+          "endMs": 444,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "guys,",
+          "startMs": 444,
+          "endMs": 821,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "welcome",
+          "startMs": 821,
+          "endMs": 1247,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "to",
+          "startMs": 1247,
+          "endMs": 1368,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Gazi",
+          "startMs": 1368,
+          "endMs": 1612,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Electronics.",
+          "startMs": 1612,
+          "endMs": 2415,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 2,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 2755,
+        "endMs": 5342,
+        "startSrt": "00:00:02,755",
+        "endSrt": "00:00:05,342"
+      },
+      "originalSrtWindow": {
+        "startMs": 3240,
+        "endMs": 7200,
+        "startRaw": "00:00:03,240",
+        "endRaw": "00:00:07,200"
+      },
+      "text": "আজকে আমরা নিয়ে এসেছি একটা super interesting topic:",
+      "speakerPrefixedText": "[Sojib]: আজকে আমরা নিয়ে এসেছি একটা super interesting topic:",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "energetic",
+      "listenerEmotion": "confident",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Smooth continuation from welcome into one-hand explanatory open palm, slight forward lean.",
+      "listenerNote": "Neha turns gaze toward Sojib with interested eyebrow lift, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আজকে",
+          "startMs": 2755,
+          "endMs": 2984,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমরা",
+          "startMs": 2984,
+          "endMs": 3213,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "নিয়ে",
+          "startMs": 3213,
+          "endMs": 3499,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "এসেছি",
+          "startMs": 3499,
+          "endMs": 3785,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "একটা",
+          "startMs": 3785,
+          "endMs": 4014,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "super",
+          "startMs": 4014,
+          "endMs": 4300,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "interesting",
+          "startMs": 4300,
+          "endMs": 4930,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "topic:",
+          "startMs": 4930,
+          "endMs": 5342,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 3,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 5430,
+        "endMs": 6978,
+        "startSrt": "00:00:05,430",
+        "endSrt": "00:00:06,978"
+      },
+      "originalSrtWindow": {
+        "startMs": 7416,
+        "endMs": 10008,
+        "startRaw": "00:00:07,416",
+        "endRaw": "00:00:10,008"
+      },
+      "text": "iPhone versus Android.",
+      "speakerPrefixedText": "[Sojib]: iPhone versus Android.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "split_vs_battle",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Balanced two-hand framing gesture presenting the core clash.",
+      "listenerNote": "Neha smiles confidently with a subtle head tilt, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 5430,
+          "endMs": 5868,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "versus",
+          "startMs": 5868,
+          "endMs": 6306,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android.",
+          "startMs": 6306,
+          "endMs": 6978,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 4,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 7467,
+        "endMs": 10028,
+        "startSrt": "00:00:07,467",
+        "endSrt": "00:00:10,028"
+      },
+      "originalSrtWindow": {
+        "startMs": 10272,
+        "endMs": 15312,
+        "startRaw": "00:00:10,272",
+        "endRaw": "00:00:15,312"
+      },
+      "text": "আমি সজিব, obviously team Android side থেকে।",
+      "speakerPrefixedText": "[Sojib]: আমি সজিব, obviously team Android side থেকে।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_self_chest",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Relaxed right hand touches chest proudly with confident smile and slight head tilt.",
+      "listenerNote": "Neha listens with a playful smile, resting hands naturally on desk.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আমি",
+          "startMs": 7467,
+          "endMs": 7668,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "সজিব,",
+          "startMs": 7668,
+          "endMs": 8084,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "obviously",
+          "startMs": 8084,
+          "endMs": 8687,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "team",
+          "startMs": 8687,
+          "endMs": 8955,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Android",
+          "startMs": 8955,
+          "endMs": 9425,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "side",
+          "startMs": 9425,
+          "endMs": 9693,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "থেকে।",
+          "startMs": 9693,
+          "endMs": 10028,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 5,
+      "actId": 1,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 10654,
+        "endMs": 13681,
+        "startSrt": "00:00:10,654",
+        "endSrt": "00:00:13,681"
+      },
+      "originalSrtWindow": {
+        "startMs": 15504,
+        "endMs": 17784,
+        "startRaw": "00:00:15,504",
+        "endRaw": "00:00:17,784"
+      },
+      "text": "And I'm Neha, and obviously team iPhone.",
+      "speakerPrefixedText": "[Neha]: And I'm Neha, and obviously team iPhone.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "point_self_chest",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Elegant seated posture, graceful hand to chest and expressive brow lift on \"obviously team iPhone\".",
+      "listenerNote": "Sojib relaxes shoulders and nods warmly toward Neha, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "And",
+          "startMs": 10654,
+          "endMs": 10911,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "I'm",
+          "startMs": 10911,
+          "endMs": 11082,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Neha,",
+          "startMs": 11082,
+          "endMs": 11612,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "and",
+          "startMs": 11612,
+          "endMs": 11868,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "obviously",
+          "startMs": 11868,
+          "endMs": 12638,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "team",
+          "startMs": 12638,
+          "endMs": 12980,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "iPhone.",
+          "startMs": 12980,
+          "endMs": 13681,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 6,
+      "actId": 1,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 14390,
+        "endMs": 17832,
+        "startSrt": "00:00:14,390",
+        "endSrt": "00:00:17,832"
+      },
+      "originalSrtWindow": {
+        "startMs": 18000,
+        "endMs": 23928,
+        "startRaw": "00:00:18,000",
+        "endRaw": "00:00:23,928"
+      },
+      "text": "Because let's be honest, classy জিনিস সবাই afford করতে পারে না।",
+      "speakerPrefixedText": "[Neha]: Because let's be honest, classy জিনিস সবাই afford করতে পারে না।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "playful",
+      "listenerEmotion": "surprised",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Playful teasing smirk, slight head tilt, graceful open hand gesture on \"classy জিনিস\".",
+      "listenerNote": "Sojib raises eyebrows in amused surprise and begins leaning forward, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Because",
+          "startMs": 14390,
+          "endMs": 14843,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "let's",
+          "startMs": 14843,
+          "endMs": 15102,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "be",
+          "startMs": 15102,
+          "endMs": 15231,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "honest,",
+          "startMs": 15231,
+          "endMs": 15762,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "classy",
+          "startMs": 15762,
+          "endMs": 16150,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "জিনিস",
+          "startMs": 16150,
+          "endMs": 16473,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "সবাই",
+          "startMs": 16473,
+          "endMs": 16732,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "afford",
+          "startMs": 16732,
+          "endMs": 17120,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "করতে",
+          "startMs": 17120,
+          "endMs": 17379,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পারে",
+          "startMs": 17379,
+          "endMs": 17638,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "না।",
+          "startMs": 17638,
+          "endMs": 17832,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 7,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 19178,
+        "endMs": 20347,
+        "startSrt": "00:00:19,178",
+        "endSrt": "00:00:20,347"
+      },
+      "originalSrtWindow": {
+        "startMs": 24800,
+        "endMs": 26450,
+        "startRaw": "00:00:24,800",
+        "endRaw": "00:00:26,450"
+      },
+      "text": "শুরুতেই attitude?",
+      "speakerPrefixedText": "[Sojib]: শুরুতেই attitude?",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "laughing",
+      "listenerEmotion": "playful",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Small forward torso lean, raised eyebrow, confident grin and brief natural chuckle.",
+      "listenerNote": "Neha gives a playful unapologetic smile and subtle shoulder movement, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "শুরুতেই",
+          "startMs": 19178,
+          "endMs": 19654,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "attitude?",
+          "startMs": 19654,
+          "endMs": 20347,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 8,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 20367,
+        "endMs": 21699,
+        "startSrt": "00:00:20,367",
+        "endSrt": "00:00:21,699"
+      },
+      "originalSrtWindow": {
+        "startMs": 26650,
+        "endMs": 28560,
+        "startRaw": "00:00:26,650",
+        "endRaw": "00:00:28,560"
+      },
+      "text": "Okay then, let's see",
+      "speakerPrefixedText": "[Sojib]: Okay then, let's see",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Natural transition from lean into relaxed open-hand challenge gesture.",
+      "listenerNote": "Neha nods confidently, ready for the debate, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Okay",
+          "startMs": 20367,
+          "endMs": 20677,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "then,",
+          "startMs": 20677,
+          "endMs": 21157,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "let's",
+          "startMs": 21157,
+          "endMs": 21467,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "see",
+          "startMs": 21467,
+          "endMs": 21699,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 9,
+      "actId": 1,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 21719,
+        "endMs": 24762,
+        "startSrt": "00:00:21,719",
+        "endSrt": "00:00:24,762"
+      },
+      "originalSrtWindow": {
+        "startMs": 28776,
+        "endMs": 34056,
+        "startRaw": "00:00:28,776",
+        "endRaw": "00:00:34,056"
+      },
+      "text": "আজকে কে জয়ী হয়—Android না iPhone?",
+      "speakerPrefixedText": "[Sojib]: আজকে কে জয়ী হয়—Android না iPhone?",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "energetic",
+      "listenerEmotion": "playful",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": null,
+      "performanceNote": "Occasional two-hand emphasis contrasting Android and iPhone with smooth follow-through.",
+      "listenerNote": "Neha maintains poised posture with a confident smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আজকে",
+          "startMs": 21719,
+          "endMs": 22122,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কে",
+          "startMs": 22122,
+          "endMs": 22324,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "জয়ী",
+          "startMs": 22324,
+          "endMs": 22727,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "হয়—Android",
+          "startMs": 22727,
+          "endMs": 23734,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "না",
+          "startMs": 23734,
+          "endMs": 23936,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone?",
+          "startMs": 23936,
+          "endMs": 24762,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 10,
+      "actId": 2,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 25595,
+        "endMs": 29898,
+        "startSrt": "00:00:25,595",
+        "endSrt": "00:00:29,898"
+      },
+      "originalSrtWindow": {
+        "startMs": 34320,
+        "endMs": 39768,
+        "startRaw": "00:00:34,320",
+        "endRaw": "00:00:39,768"
+      },
+      "text": "First of all, iPhone মানে premium look, class, simplicity—",
+      "speakerPrefixedText": "[Neha]: First of all, iPhone মানে premium look, class, simplicity—",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Elegant hand presentation toward the floating iPhone cutout with confident smile.",
+      "listenerNote": "Sojib listens attentively with a slightly skeptical brow tilt, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "First",
+          "startMs": 25595,
+          "endMs": 25988,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "of",
+          "startMs": 25988,
+          "endMs": 26145,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "all,",
+          "startMs": 26145,
+          "endMs": 26553,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 26553,
+          "endMs": 27024,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "মানে",
+          "startMs": 27024,
+          "endMs": 27338,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "premium",
+          "startMs": 27338,
+          "endMs": 27888,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "look,",
+          "startMs": 27888,
+          "endMs": 28375,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "class,",
+          "startMs": 28375,
+          "endMs": 28940,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "simplicity—",
+          "startMs": 28940,
+          "endMs": 29898,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 11,
+      "actId": 2,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 30270,
+        "endMs": 32090,
+        "startSrt": "00:00:30,270",
+        "endSrt": "00:00:32,090"
+      },
+      "originalSrtWindow": {
+        "startMs": 39984,
+        "endMs": 43536,
+        "startRaw": "00:00:39,984",
+        "endRaw": "00:00:43,536"
+      },
+      "text": "আর একবার হাতে নিলেই আলাদা vibe.",
+      "speakerPrefixedText": "[Neha]: আর একবার হাতে নিলেই আলাদা vibe.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "proud",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Smooth phrase continuation, subtle head tilt and expressive hand movement on \"আলাদা vibe\".",
+      "listenerNote": "Sojib nods lightly (\"হুম, true\" anticipation) while keeping mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 30270,
+          "endMs": 30404,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "একবার",
+          "startMs": 30404,
+          "endMs": 30738,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "হাতে",
+          "startMs": 30738,
+          "endMs": 31006,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "নিলেই",
+          "startMs": 31006,
+          "endMs": 31341,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আলাদা",
+          "startMs": 31341,
+          "endMs": 31675,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "vibe.",
+          "startMs": 31675,
+          "endMs": 32090,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 12,
+      "actId": 2,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 32585,
+        "endMs": 35912,
+        "startSrt": "00:00:32,585",
+        "endSrt": "00:00:35,912"
+      },
+      "originalSrtWindow": {
+        "startMs": 43824,
+        "endMs": 47760,
+        "startRaw": "00:00:43,824",
+        "endRaw": "00:00:47,760"
+      },
+      "text": "হুম, true, but honestly সব iPhone একরকম লাগে না?",
+      "speakerPrefixedText": "[Sojib]: হুম, true, but honestly সব iPhone একরকম লাগে না?",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "skeptical",
+      "listenerEmotion": "playful",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Conceding head nod on \"হুম, true\", then forward lean and questioning open palm.",
+      "listenerNote": "Neha tilts her head with an amused skeptical smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "হুম,",
+          "startMs": 32585,
+          "endMs": 32982,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "true,",
+          "startMs": 32982,
+          "endMs": 33455,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "but",
+          "startMs": 33455,
+          "endMs": 33684,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "honestly",
+          "startMs": 33684,
+          "endMs": 34294,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "সব",
+          "startMs": 34294,
+          "endMs": 34447,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 34447,
+          "endMs": 34905,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "একরকম",
+          "startMs": 34905,
+          "endMs": 35286,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "লাগে",
+          "startMs": 35286,
+          "endMs": 35592,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "না?",
+          "startMs": 35592,
+          "endMs": 35912,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 13,
+      "actId": 2,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 36128,
+        "endMs": 37564,
+        "startSrt": "00:00:36,128",
+        "endSrt": "00:00:37,564"
+      },
+      "originalSrtWindow": {
+        "startMs": 47976,
+        "endMs": 50520,
+        "startRaw": "00:00:47,976",
+        "endRaw": "00:00:50,520"
+      },
+      "text": "Every year same look.",
+      "speakerPrefixedText": "[Sojib]: Every year same look.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "playful",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Points naturally toward the cloned iPhone visual with a witty smirk and raised eyebrow.",
+      "listenerNote": "Neha gives a subtle playful eye-roll and smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Every",
+          "startMs": 36128,
+          "endMs": 36502,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "year",
+          "startMs": 36502,
+          "endMs": 36801,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "same",
+          "startMs": 36801,
+          "endMs": 37100,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "look.",
+          "startMs": 37100,
+          "endMs": 37564,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 14,
+      "actId": 2,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 37996,
+        "endMs": 39341,
+        "startSrt": "00:00:37,996",
+        "endSrt": "00:00:39,341"
+      },
+      "originalSrtWindow": {
+        "startMs": 50832,
+        "endMs": 54240,
+        "startRaw": "00:00:50,832",
+        "endRaw": "00:00:54,240"
+      },
+      "text": "Android-এ variety আছে, boss.",
+      "speakerPrefixedText": "[Sojib]: Android-এ variety আছে, boss.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "android_curved_cutout.png",
+      "performanceNote": "Natural one-hand explanatory gesture with relaxed shoulder posture on \"variety আছে, boss\".",
+      "listenerNote": "Neha watches attentively in relaxed listening posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Android-এ",
+          "startMs": 37996,
+          "endMs": 38404,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "variety",
+          "startMs": 38404,
+          "endMs": 38760,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "আছে,",
+          "startMs": 38760,
+          "endMs": 39025,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "boss.",
+          "startMs": 39025,
+          "endMs": 39341,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 15,
+      "actId": 2,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 39685,
+        "endMs": 43914,
+        "startSrt": "00:00:39,685",
+        "endSrt": "00:00:43,914"
+      },
+      "originalSrtWindow": {
+        "startMs": 54480,
+        "endMs": 59472,
+        "startRaw": "00:00:54,480",
+        "endRaw": "00:00:59,472"
+      },
+      "text": "Curved display, color choice, glass finish, even leather back.",
+      "speakerPrefixedText": "[Sojib]: Curved display, color choice, glass finish, even leather back.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "finger_count_beat",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "focus_sojib_left",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "android_leather_cutout.png",
+      "performanceNote": "Progressive finger-count and wrist beats synced to the 4 material finishes.",
+      "listenerNote": "Neha nods acknowledging the variety, preparing her Apple class response.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Curved",
+          "startMs": 39685,
+          "endMs": 40117,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "display,",
+          "startMs": 40117,
+          "endMs": 40778,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "color",
+          "startMs": 40778,
+          "endMs": 41138,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "choice,",
+          "startMs": 41138,
+          "endMs": 41728,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "glass",
+          "startMs": 41728,
+          "endMs": 42087,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "finish,",
+          "startMs": 42087,
+          "endMs": 42677,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "even",
+          "startMs": 42677,
+          "endMs": 42965,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "leather",
+          "startMs": 42965,
+          "endMs": 43468,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "back.",
+          "startMs": 43468,
+          "endMs": 43914,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 16,
+      "actId": 2,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 45292,
+        "endMs": 48888,
+        "startSrt": "00:00:45,292",
+        "endSrt": "00:00:48,888"
+      },
+      "originalSrtWindow": {
+        "startMs": 59688,
+        "endMs": 63864,
+        "startRaw": "00:00:59,688",
+        "endRaw": "00:01:03,864"
+      },
+      "text": "হ্যাঁ, variety তো আছে, but class always stays with Apple.",
+      "speakerPrefixedText": "[Neha]: হ্যাঁ, variety তো আছে, but class always stays with Apple.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Poised nod on \"হ্যাঁ, variety তো আছে\", then confident smile and graceful hand emphasis on \"class always stays with Apple\".",
+      "listenerNote": "Sojib smiles with relaxed shoulders, ready for his quick counter-line.",
+      "wordLipSyncTimings": [
+        {
+          "word": "হ্যাঁ,",
+          "startMs": 45292,
+          "endMs": 45794,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "variety",
+          "startMs": 45794,
+          "endMs": 46282,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "তো",
+          "startMs": 46282,
+          "endMs": 46421,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আছে,",
+          "startMs": 46421,
+          "endMs": 46783,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "but",
+          "startMs": 46783,
+          "endMs": 46992,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "class",
+          "startMs": 46992,
+          "endMs": 47341,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "always",
+          "startMs": 47341,
+          "endMs": 47759,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "stays",
+          "startMs": 47759,
+          "endMs": 48107,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "with",
+          "startMs": 48107,
+          "endMs": 48386,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Apple.",
+          "startMs": 48386,
+          "endMs": 48888,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 17,
+      "actId": 2,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 49276,
+        "endMs": 50762,
+        "startSrt": "00:00:49,276",
+        "endSrt": "00:00:50,762"
+      },
+      "originalSrtWindow": {
+        "startMs": 64128,
+        "endMs": 66672,
+        "startRaw": "00:01:04,128",
+        "endRaw": "00:01:06,672"
+      },
+      "text": "আর freedom থাকে Android-এ।",
+      "speakerPrefixedText": "[Sojib]: আর freedom থাকে Android-এ।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Concise, grounded one-hand open gesture and confident nod on \"freedom\".",
+      "listenerNote": "Neha smiles and shifts posture slightly to launch the Performance topic.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 49276,
+          "endMs": 49411,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "freedom",
+          "startMs": 49411,
+          "endMs": 49884,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "থাকে",
+          "startMs": 49884,
+          "endMs": 50154,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android-এ।",
+          "startMs": 50154,
+          "endMs": 50762,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 18,
+      "actId": 3,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 51241,
+        "endMs": 54333,
+        "startSrt": "00:00:51,241",
+        "endSrt": "00:00:54,333"
+      },
+      "originalSrtWindow": {
+        "startMs": 66960,
+        "endMs": 71880,
+        "startRaw": "00:01:06,960",
+        "endRaw": "00:01:11,880"
+      },
+      "text": "Performance বললে iPhone is unbeatable.",
+      "speakerPrefixedText": "[Neha]: Performance বললে iPhone is unbeatable.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "point_product_visual",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "chip_a20_pro.png",
+      "performanceNote": "Natural hand movement presenting the A20 Pro chip visual with confident smile.",
+      "listenerNote": "Sojib listens attentively with relaxed posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Performance",
+          "startMs": 51241,
+          "endMs": 52207,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "বললে",
+          "startMs": 52207,
+          "endMs": 52559,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 52559,
+          "endMs": 53086,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "is",
+          "startMs": 53086,
+          "endMs": 53261,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "unbeatable.",
+          "startMs": 53261,
+          "endMs": 54333,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 19,
+      "actId": 3,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 54605,
+        "endMs": 58314,
+        "startSrt": "00:00:54,605",
+        "endSrt": "00:00:58,314"
+      },
+      "originalSrtWindow": {
+        "startMs": 72120,
+        "endMs": 76992,
+        "startRaw": "00:01:12,120",
+        "endRaw": "00:01:16,992"
+      },
+      "text": "A20 Pro chip, smooth UI, zero lag.",
+      "speakerPrefixedText": "[Neha]: A20 Pro chip, smooth UI, zero lag.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "finger_count_beat",
+      "emotion": "proud",
+      "listenerEmotion": "surprised",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "chip_a20_pro.png",
+      "performanceNote": "Smooth continuation counting \"A20 Pro chip, smooth UI, zero lag\" with natural wrist articulation.",
+      "listenerNote": "Sojib leans in slightly, ready to jump in with \"Wait, wait\".",
+      "wordLipSyncTimings": [
+        {
+          "word": "A20",
+          "startMs": 54605,
+          "endMs": 54957,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Pro",
+          "startMs": 54957,
+          "endMs": 55309,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "chip,",
+          "startMs": 55309,
+          "endMs": 56037,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "smooth",
+          "startMs": 56037,
+          "endMs": 56741,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "UI,",
+          "startMs": 56741,
+          "endMs": 57234,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "zero",
+          "startMs": 57234,
+          "endMs": 57704,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "lag.",
+          "startMs": 57704,
+          "endMs": 58314,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 20,
+      "actId": 3,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 58914,
+        "endMs": 63927,
+        "startSrt": "00:00:58,914",
+        "endSrt": "00:01:03,927"
+      },
+      "originalSrtWindow": {
+        "startMs": 77184,
+        "endMs": 82800,
+        "startRaw": "00:01:17,184",
+        "endRaw": "00:01:22,800"
+      },
+      "text": "Wait, wait. Android now runs on Snapdragon 8 Elite Extreme Gen 6.",
+      "speakerPrefixedText": "[Sojib]: Wait, wait. Android now runs on Snapdragon 8 Elite Extreme Gen 6.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "stop_wait_emphasis",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "chip_snapdragon_8_elite.png",
+      "performanceNote": "Natural \"Wait, wait\" raised palm followed by pointing toward the Snapdragon 8 Elite Gen 6 visual.",
+      "listenerNote": "Neha raises eyebrows in playful reaction, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Wait,",
+          "startMs": 58914,
+          "endMs": 59435,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "wait.",
+          "startMs": 59435,
+          "endMs": 59957,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 59957,
+          "endMs": 60546,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "now",
+          "startMs": 60546,
+          "endMs": 60798,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "runs",
+          "startMs": 60798,
+          "endMs": 61135,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "on",
+          "startMs": 61135,
+          "endMs": 61303,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Snapdragon",
+          "startMs": 61303,
+          "endMs": 62144,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "8",
+          "startMs": 62144,
+          "endMs": 62312,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Elite",
+          "startMs": 62312,
+          "endMs": 62733,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Extreme",
+          "startMs": 62733,
+          "endMs": 63321,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Gen",
+          "startMs": 63321,
+          "endMs": 63574,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "6.",
+          "startMs": 63574,
+          "endMs": 63927,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 21,
+      "actId": 3,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 64537,
+        "endMs": 69004,
+        "startSrt": "00:01:04,537",
+        "endSrt": "00:01:09,004"
+      },
+      "originalSrtWindow": {
+        "startMs": 82992,
+        "endMs": 87840,
+        "startRaw": "00:01:22,992",
+        "endRaw": "00:01:27,840"
+      },
+      "text": "144Hz AMOLED display, buttery smooth experience, bro.",
+      "speakerPrefixedText": "[Sojib]: 144Hz AMOLED display, buttery smooth experience, bro.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "energetic",
+      "listenerEmotion": "playful",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "android_curved_cutout.png",
+      "performanceNote": "Smooth fluid hand sweep matching \"buttery smooth experience, bro\".",
+      "listenerNote": "Neha watches the 144Hz display graphic attentively, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "144Hz",
+          "startMs": 64537,
+          "endMs": 64978,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "AMOLED",
+          "startMs": 64978,
+          "endMs": 65508,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "display,",
+          "startMs": 65508,
+          "endMs": 66320,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "buttery",
+          "startMs": 66320,
+          "endMs": 66938,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "smooth",
+          "startMs": 66938,
+          "endMs": 67468,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "experience,",
+          "startMs": 67468,
+          "endMs": 68545,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "bro.",
+          "startMs": 68545,
+          "endMs": 69004,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 22,
+      "actId": 3,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 69544,
+        "endMs": 73699,
+        "startSrt": "00:01:09,544",
+        "endSrt": "00:01:13,699"
+      },
+      "originalSrtWindow": {
+        "startMs": 88056,
+        "endMs": 93192,
+        "startRaw": "00:01:28,056",
+        "endRaw": "00:01:33,192"
+      },
+      "text": "আর customization? Icon থেকে theme, everything your way.",
+      "speakerPrefixedText": "[Sojib]: আর customization? Icon থেকে theme, everything your way.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "proud",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_sojib_left",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "android_curved_cutout.png",
+      "performanceNote": "Continuous phrase flow into relaxed one-hand explanatory gesture on \"everything your way\".",
+      "listenerNote": "Neha tilts head thoughtfully, preparing her optimization argument.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 69544,
+          "endMs": 69705,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "customization?",
+          "startMs": 69705,
+          "endMs": 70929,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Icon",
+          "startMs": 70929,
+          "endMs": 71251,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "থেকে",
+          "startMs": 71251,
+          "endMs": 71573,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "theme,",
+          "startMs": 71573,
+          "endMs": 72153,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "everything",
+          "startMs": 72153,
+          "endMs": 72958,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "your",
+          "startMs": 72958,
+          "endMs": 73280,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "way.",
+          "startMs": 73280,
+          "endMs": 73699,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 23,
+      "actId": 3,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 74327,
+        "endMs": 76994,
+        "startSrt": "00:01:14,327",
+        "endSrt": "00:01:16,994"
+      },
+      "originalSrtWindow": {
+        "startMs": 93432,
+        "endMs": 97920,
+        "startRaw": "00:01:33,432",
+        "endRaw": "00:01:37,920"
+      },
+      "text": "But optimization matters more than specs.",
+      "speakerPrefixedText": "[Neha]: But optimization matters more than specs.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Measured, poised one-hand explanation emphasizing \"optimization matters more than specs\".",
+      "listenerNote": "Sojib listens with a slight nod, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 74327,
+          "endMs": 74542,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "optimization",
+          "startMs": 74542,
+          "endMs": 75402,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "matters",
+          "startMs": 75402,
+          "endMs": 75904,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "more",
+          "startMs": 75904,
+          "endMs": 76191,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "than",
+          "startMs": 76191,
+          "endMs": 76478,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "specs.",
+          "startMs": 76478,
+          "endMs": 76994,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 24,
+      "actId": 3,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 77593,
+        "endMs": 80129,
+        "startSrt": "00:01:17,593",
+        "endSrt": "00:01:20,129"
+      },
+      "originalSrtWindow": {
+        "startMs": 98232,
+        "endMs": 102168,
+        "startRaw": "00:01:38,232",
+        "endRaw": "00:01:42,168"
+      },
+      "text": "iPhone never lags, even after years.",
+      "speakerPrefixedText": "[Neha]: iPhone never lags, even after years.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "proud",
+      "listenerEmotion": "confident",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Confident smile and steady hand gesture on \"never lags, even after years\".",
+      "listenerNote": "Sojib nods in agreement (\"True...\") while keeping mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 77593,
+          "endMs": 78049,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "never",
+          "startMs": 78049,
+          "endMs": 78428,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "lags,",
+          "startMs": 78428,
+          "endMs": 78899,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "even",
+          "startMs": 78899,
+          "endMs": 79203,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "after",
+          "startMs": 79203,
+          "endMs": 79582,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "years.",
+          "startMs": 79582,
+          "endMs": 80129,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 25,
+      "actId": 3,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 81326,
+        "endMs": 83906,
+        "startSrt": "00:01:21,326",
+        "endSrt": "00:01:23,906"
+      },
+      "originalSrtWindow": {
+        "startMs": 102384,
+        "endMs": 106368,
+        "startRaw": "00:01:42,384",
+        "endRaw": "00:01:46,368"
+      },
+      "text": "True, but Android gives you total control.",
+      "speakerPrefixedText": "[Sojib]: True, but Android gives you total control.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Relaxed nod on \"True\", then assertive open palm on \"total control\".",
+      "listenerNote": "Neha listens in relaxed seated posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "True,",
+          "startMs": 81326,
+          "endMs": 81743,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "but",
+          "startMs": 81743,
+          "endMs": 81944,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 81944,
+          "endMs": 82414,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "gives",
+          "startMs": 82414,
+          "endMs": 82750,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "you",
+          "startMs": 82750,
+          "endMs": 82952,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "total",
+          "startMs": 82952,
+          "endMs": 83288,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "control.",
+          "startMs": 83288,
+          "endMs": 83906,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 26,
+      "actId": 3,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 84424,
+        "endMs": 86185,
+        "startSrt": "00:01:24,424",
+        "endSrt": "00:01:26,185"
+      },
+      "originalSrtWindow": {
+        "startMs": 106560,
+        "endMs": 108960,
+        "startRaw": "00:01:46,560",
+        "endRaw": "00:01:48,960"
+      },
+      "text": "তোমার phone, তোমার rules.",
+      "speakerPrefixedText": "[Sojib]: তোমার phone, তোমার rules.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Grounded two-hand emphasis beat on \"তোমার phone, তোমার rules\" with clean settle.",
+      "listenerNote": "Neha smiles confidently, ready to introduce the Camera battle.",
+      "wordLipSyncTimings": [
+        {
+          "word": "তোমার",
+          "startMs": 84424,
+          "endMs": 84785,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "phone,",
+          "startMs": 84785,
+          "endMs": 85305,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "তোমার",
+          "startMs": 85305,
+          "endMs": 85665,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "rules.",
+          "startMs": 85665,
+          "endMs": 86185,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 27,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 86817,
+        "endMs": 88556,
+        "startSrt": "00:01:26,817",
+        "endSrt": "00:01:28,556"
+      },
+      "originalSrtWindow": {
+        "startMs": 109344,
+        "endMs": 112992,
+        "startRaw": "00:01:49,344",
+        "endRaw": "00:01:52,992"
+      },
+      "text": "Camera নিয়ে কিছু বলারই নাই।",
+      "speakerPrefixedText": "[Neha]: Camera নিয়ে কিছু বলারই নাই।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Confident, effortless hand gesture and eyebrow lift on \"Camera নিয়ে কিছু বলারই নাই\".",
+      "listenerNote": "Sojib grins skeptically in his chair, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Camera",
+          "startMs": 86817,
+          "endMs": 87252,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "নিয়ে",
+          "startMs": 87252,
+          "endMs": 87614,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কিছু",
+          "startMs": 87614,
+          "endMs": 87904,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "বলারই",
+          "startMs": 87904,
+          "endMs": 88266,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "নাই।",
+          "startMs": 88266,
+          "endMs": 88556,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 28,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 88934,
+        "endMs": 90963,
+        "startSrt": "00:01:28,934",
+        "endSrt": "00:01:30,963"
+      },
+      "originalSrtWindow": {
+        "startMs": 113304,
+        "endMs": 117024,
+        "startRaw": "00:01:53,304",
+        "endRaw": "00:01:57,024"
+      },
+      "text": "iPhone shots always look natural.",
+      "speakerPrefixedText": "[Neha]: iPhone shots always look natural.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "point_product_visual",
+      "emotion": "proud",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Graceful presentation toward the camera visual on \"always look natural\".",
+      "listenerNote": "Sojib watches the sample shot visual attentively, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 88934,
+          "endMs": 89337,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "shots",
+          "startMs": 89337,
+          "endMs": 89673,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "always",
+          "startMs": 89673,
+          "endMs": 90076,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "look",
+          "startMs": 90076,
+          "endMs": 90345,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "natural.",
+          "startMs": 90345,
+          "endMs": 90963,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 29,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 91452,
+        "endMs": 93200,
+        "startSrt": "00:01:31,452",
+        "endSrt": "00:01:33,200"
+      },
+      "originalSrtWindow": {
+        "startMs": 117288,
+        "endMs": 119064,
+        "startRaw": "00:01:57,288",
+        "endRaw": "00:01:59,064"
+      },
+      "text": "Cinematic mode-টা next level.",
+      "speakerPrefixedText": "[Neha]: Cinematic mode-টা next level.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "camera_frame_hands",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "focus_neha_right",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Expressive framing hand gesture and proud head tilt on \"Cinematic mode-টা next level\".",
+      "listenerNote": "Sojib leans forward with energetic anticipation to counter, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Cinematic",
+          "startMs": 91452,
+          "endMs": 92052,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "mode-টা",
+          "startMs": 92052,
+          "endMs": 92453,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "next",
+          "startMs": 92453,
+          "endMs": 92720,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "level.",
+          "startMs": 92720,
+          "endMs": 93200,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 30,
+      "actId": 4,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 93711,
+        "endMs": 99445,
+        "startSrt": "00:01:33,711",
+        "endSrt": "00:01:39,445"
+      },
+      "originalSrtWindow": {
+        "startMs": 119280,
+        "endMs": 125424,
+        "startRaw": "00:01:59,280",
+        "endRaw": "00:02:05,424"
+      },
+      "text": "Come on! Pixel, Samsung, AI camera, night mode, periscope zoom—",
+      "speakerPrefixedText": "[Sojib]: Come on! Pixel, Samsung, AI camera, night mode, periscope zoom—",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "finger_count_beat",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "focus_sojib_left",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "camera_periscope_lens.png",
+      "performanceNote": "Forward lean on \"Come on!\", then dynamic finger/wrist beats across Pixel, Samsung, AI camera, night mode, periscope zoom.",
+      "listenerNote": "Neha raises an amused eyebrow at the long list of camera features, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Come",
+          "startMs": 93711,
+          "endMs": 94086,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "on!",
+          "startMs": 94086,
+          "endMs": 94479,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Pixel,",
+          "startMs": 94479,
+          "endMs": 95154,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Samsung,",
+          "startMs": 95154,
+          "endMs": 96016,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "AI",
+          "startMs": 96016,
+          "endMs": 96203,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "camera,",
+          "startMs": 96203,
+          "endMs": 96972,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "night",
+          "startMs": 96972,
+          "endMs": 97440,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "mode,",
+          "startMs": 97440,
+          "endMs": 98021,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "periscope",
+          "startMs": 98021,
+          "endMs": 98864,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "zoom—",
+          "startMs": 98864,
+          "endMs": 99445,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 31,
+      "actId": 4,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 99889,
+        "endMs": 101131,
+        "startSrt": "00:01:39,889",
+        "endSrt": "00:01:41,131"
+      },
+      "originalSrtWindow": {
+        "startMs": 125616,
+        "endMs": 128856,
+        "startRaw": "00:02:05,616",
+        "endRaw": "00:02:08,856"
+      },
+      "text": "iPhone can't even come close.",
+      "speakerPrefixedText": "[Sojib]: iPhone can't even come close.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "camera_periscope_lens.png",
+      "performanceNote": "Points toward the Periscope lens cutaway with a confident smirk.",
+      "listenerNote": "Neha shakes her head lightly with a knowing smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 99889,
+          "endMs": 100185,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "can't",
+          "startMs": 100185,
+          "endMs": 100382,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "even",
+          "startMs": 100382,
+          "endMs": 100579,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "come",
+          "startMs": 100579,
+          "endMs": 100776,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "close.",
+          "startMs": 100776,
+          "endMs": 101131,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 32,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 101808,
+        "endMs": 103961,
+        "startSrt": "00:01:41,808",
+        "endSrt": "00:01:43,961"
+      },
+      "originalSrtWindow": {
+        "startMs": 129528,
+        "endMs": 133176,
+        "startRaw": "00:02:09,528",
+        "endRaw": "00:02:13,176"
+      },
+      "text": "But iPhone photo looks realistic.",
+      "speakerPrefixedText": "[Neha]: But iPhone photo looks realistic.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "point_product_visual",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": null,
+      "performanceNote": "Natural hand comparison gesture highlighting \"iPhone photo looks realistic\".",
+      "listenerNote": "Sojib looks at the comparison with an amused grin forming, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 101808,
+          "endMs": 102022,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 102022,
+          "endMs": 102450,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "photo",
+          "startMs": 102450,
+          "endMs": 102806,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "looks",
+          "startMs": 102806,
+          "endMs": 103163,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "realistic.",
+          "startMs": 103163,
+          "endMs": 103961,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 33,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 104359,
+        "endMs": 106286,
+        "startSrt": "00:01:44,359",
+        "endSrt": "00:01:46,286"
+      },
+      "originalSrtWindow": {
+        "startMs": 133368,
+        "endMs": 136992,
+        "startRaw": "00:02:13,368",
+        "endRaw": "00:02:16,992"
+      },
+      "text": "Android একটু oversharp করে দেয়।",
+      "speakerPrefixedText": "[Neha]: Android একটু oversharp করে দেয়।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "playful",
+      "listenerEmotion": "laughing",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Playful teasing expression and pinch/detail wrist gesture on \"একটু oversharp করে দেয়\".",
+      "listenerNote": "Sojib chuckles quietly with closed mouth, ready with his comeback.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Android",
+          "startMs": 104359,
+          "endMs": 104841,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "একটু",
+          "startMs": 104841,
+          "endMs": 105116,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "oversharp",
+          "startMs": 105116,
+          "endMs": 105735,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "করে",
+          "startMs": 105735,
+          "endMs": 105942,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "দেয়।",
+          "startMs": 105942,
+          "endMs": 106286,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 34,
+      "actId": 4,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 107550,
+        "endMs": 109151,
+        "startSrt": "00:01:47,550",
+        "endSrt": "00:01:49,151"
+      },
+      "originalSrtWindow": {
+        "startMs": 137232,
+        "endMs": 139128,
+        "startRaw": "00:02:17,232",
+        "endRaw": "00:02:19,128"
+      },
+      "text": "That's called details, baby.",
+      "speakerPrefixedText": "[Sojib]: That's called details, baby.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "playful",
+      "listenerEmotion": "laughing",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Slight head tilt, eyebrow raise, forward lean and confident smile on \"That's called details, baby\".",
+      "listenerNote": "Neha laughs and rolls her eyes playfully, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "That's",
+          "startMs": 107550,
+          "endMs": 107853,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "called",
+          "startMs": 107853,
+          "endMs": 108217,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "details,",
+          "startMs": 108217,
+          "endMs": 108775,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "baby.",
+          "startMs": 108775,
+          "endMs": 109151,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 35,
+      "actId": 4,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 110715,
+        "endMs": 113211,
+        "startSrt": "00:01:50,715",
+        "endSrt": "00:01:53,211"
+      },
+      "originalSrtWindow": {
+        "startMs": 139368,
+        "endMs": 143400,
+        "startRaw": "00:02:19,368",
+        "endRaw": "00:02:23,400"
+      },
+      "text": "তুমি details দেখো, আমরা beauty দেখি।",
+      "speakerPrefixedText": "[Neha]: তুমি details দেখো, আমরা beauty দেখি।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "humorous_eyeroll_laugh",
+      "emotion": "laughing",
+      "listenerEmotion": "laughing",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Natural laughter, brief eye-roll, gesturing toward Sojib on \"তুমি details দেখো\" and self on \"আমরা beauty দেখি\".",
+      "listenerNote": "Sojib smiles and chuckles warmly with closed mouth.",
+      "wordLipSyncTimings": [
+        {
+          "word": "তুমি",
+          "startMs": 110715,
+          "endMs": 111025,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "details",
+          "startMs": 111025,
+          "endMs": 111568,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "দেখো,",
+          "startMs": 111568,
+          "endMs": 112048,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমরা",
+          "startMs": 112048,
+          "endMs": 112358,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "beauty",
+          "startMs": 112358,
+          "endMs": 112823,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "দেখি।",
+          "startMs": 112823,
+          "endMs": 113211,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 36,
+      "actId": 5,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 113894,
+        "endMs": 115205,
+        "startSrt": "00:01:53,894",
+        "endSrt": "00:01:55,205"
+      },
+      "originalSrtWindow": {
+        "startMs": 143616,
+        "endMs": 145368,
+        "startRaw": "00:02:23,616",
+        "endRaw": "00:02:25,368"
+      },
+      "text": "Okay, battery life.",
+      "speakerPrefixedText": "[Neha]: Okay, battery life.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Clean conversational transition gesture introducing \"Okay, battery life\".",
+      "listenerNote": "Sojib settles into an attentive listening posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Okay,",
+          "startMs": 113894,
+          "endMs": 114313,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "battery",
+          "startMs": 114313,
+          "endMs": 114786,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "life.",
+          "startMs": 114786,
+          "endMs": 115205,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 37,
+      "actId": 5,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 115717,
+        "endMs": 119054,
+        "startSrt": "00:01:55,717",
+        "endSrt": "00:01:59,054"
+      },
+      "originalSrtWindow": {
+        "startMs": 145560,
+        "endMs": 149136,
+        "startRaw": "00:02:25,560",
+        "endRaw": "00:02:29,136"
+      },
+      "text": "iPhone battery health থাকে long-term, আর safe charging.",
+      "speakerPrefixedText": "[Neha]: iPhone battery health থাকে long-term, আর safe charging.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "proud",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Smooth continuation with poised hand gesture presenting long-term battery health.",
+      "listenerNote": "Sojib raises an eyebrow, eager to bring up 120W fast charging.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 115717,
+          "endMs": 116122,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "battery",
+          "startMs": 116122,
+          "endMs": 116595,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "health",
+          "startMs": 116595,
+          "endMs": 117000,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "থাকে",
+          "startMs": 117000,
+          "endMs": 117271,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "long-term,",
+          "startMs": 117271,
+          "endMs": 117960,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "আর",
+          "startMs": 117960,
+          "endMs": 118095,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "safe",
+          "startMs": 118095,
+          "endMs": 118365,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "charging.",
+          "startMs": 118365,
+          "endMs": 119054,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 38,
+      "actId": 5,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 120022,
+        "endMs": 122291,
+        "startSrt": "00:02:00,022",
+        "endSrt": "00:02:02,291"
+      },
+      "originalSrtWindow": {
+        "startMs": 149328,
+        "endMs": 151560,
+        "startRaw": "00:02:29,328",
+        "endRaw": "00:02:31,560"
+      },
+      "text": "Android users don't wait hours to charge.",
+      "speakerPrefixedText": "[Sojib]: Android users don't wait hours to charge.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Small forward lean and natural one-hand dismissal of slow charging.",
+      "listenerNote": "Neha watches Sojib with an amused expression, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Android",
+          "startMs": 120022,
+          "endMs": 120473,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "users",
+          "startMs": 120473,
+          "endMs": 120796,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "don't",
+          "startMs": 120796,
+          "endMs": 121053,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "wait",
+          "startMs": 121053,
+          "endMs": 121311,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "hours",
+          "startMs": 121311,
+          "endMs": 121634,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "to",
+          "startMs": 121634,
+          "endMs": 121762,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "charge.",
+          "startMs": 121762,
+          "endMs": 122291,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 39,
+      "actId": 5,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 122692,
+        "endMs": 126014,
+        "startSrt": "00:02:02,692",
+        "endSrt": "00:02:06,014"
+      },
+      "originalSrtWindow": {
+        "startMs": 151752,
+        "endMs": 154800,
+        "startRaw": "00:02:31,752",
+        "endRaw": "00:02:34,800"
+      },
+      "text": "100 watt, 120 watt—২০ মিনিটে full charge.",
+      "speakerPrefixedText": "[Sojib]: 100 watt, 120 watt—২০ মিনিটে full charge.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "energetic",
+      "listenerEmotion": "surprised",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "usb_c_supercharger.png",
+      "performanceNote": "Points toward the 120W charging visual with crisp two-beat wrist emphasis on \"100 watt, 120 watt\".",
+      "listenerNote": "Neha raises her eyebrows slightly at the 20-minute charge claim, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "100",
+          "startMs": 122692,
+          "endMs": 122966,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "watt,",
+          "startMs": 122966,
+          "endMs": 123532,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "120",
+          "startMs": 123532,
+          "endMs": 123805,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "watt—২০",
+          "startMs": 123805,
+          "endMs": 124353,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "মিনিটে",
+          "startMs": 124353,
+          "endMs": 124901,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "full",
+          "startMs": 124901,
+          "endMs": 125266,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "charge.",
+          "startMs": 125266,
+          "endMs": 126014,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 40,
+      "actId": 5,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 126403,
+        "endMs": 128928,
+        "startSrt": "00:02:06,403",
+        "endSrt": "00:02:08,928"
+      },
+      "originalSrtWindow": {
+        "startMs": 154992,
+        "endMs": 157920,
+        "startRaw": "00:02:34,992",
+        "endRaw": "00:02:37,920"
+      },
+      "text": "আর Type-C তো আছেই, universal plug.",
+      "speakerPrefixedText": "[Sojib]: আর Type-C তো আছেই, universal plug.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "usb_c_supercharger.png",
+      "performanceNote": "Relaxed open-hand gesture on \"আর Type-C তো আছেই, universal plug\".",
+      "listenerNote": "Neha nods calmly, preparing her thermal stability point.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 126403,
+          "endMs": 126569,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Type-C",
+          "startMs": 126569,
+          "endMs": 126984,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "তো",
+          "startMs": 126984,
+          "endMs": 127151,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আছেই,",
+          "startMs": 127151,
+          "endMs": 127666,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "universal",
+          "startMs": 127666,
+          "endMs": 128413,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "plug.",
+          "startMs": 128413,
+          "endMs": 128928,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 41,
+      "actId": 5,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 129518,
+        "endMs": 133136,
+        "startSrt": "00:02:09,518",
+        "endSrt": "00:02:13,136"
+      },
+      "originalSrtWindow": {
+        "startMs": 158112,
+        "endMs": 161520,
+        "startRaw": "00:02:38,112",
+        "endRaw": "00:02:41,520"
+      },
+      "text": "Still, iPhone runs whole day smooth, no heating issues.",
+      "speakerPrefixedText": "[Neha]: Still, iPhone runs whole day smooth, no heating issues.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Calm, composed hand gesture emphasizing \"whole day smooth, no heating issues\".",
+      "listenerNote": "Sojib nods in partial agreement (\"True...\") with mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Still,",
+          "startMs": 129518,
+          "endMs": 130033,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 130033,
+          "endMs": 130462,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "runs",
+          "startMs": 130462,
+          "endMs": 130748,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "whole",
+          "startMs": 130748,
+          "endMs": 131105,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "day",
+          "startMs": 131105,
+          "endMs": 131320,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "smooth,",
+          "startMs": 131320,
+          "endMs": 131906,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "no",
+          "startMs": 131906,
+          "endMs": 132049,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "heating",
+          "startMs": 132049,
+          "endMs": 132550,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "issues.",
+          "startMs": 132550,
+          "endMs": 133136,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 42,
+      "actId": 5,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 133780,
+        "endMs": 136983,
+        "startSrt": "00:02:13,780",
+        "endSrt": "00:02:16,983"
+      },
+      "originalSrtWindow": {
+        "startMs": 161712,
+        "endMs": 164400,
+        "startRaw": "00:02:41,712",
+        "endRaw": "00:02:44,400"
+      },
+      "text": "True, but আমরা power আর speed দুইটাই চাই।",
+      "speakerPrefixedText": "[Sojib]: True, but আমরা power আর speed দুইটাই চাই।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Occasional two-hand emphasis on \"power আর speed দুইটাই চাই\" before settling to rest.",
+      "listenerNote": "Neha smiles confidently, ready to unveil her strongest card: Apple Ecosystem.",
+      "wordLipSyncTimings": [
+        {
+          "word": "True,",
+          "startMs": 133780,
+          "endMs": 134344,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "but",
+          "startMs": 134344,
+          "endMs": 134617,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমরা",
+          "startMs": 134617,
+          "endMs": 134981,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "power",
+          "startMs": 134981,
+          "endMs": 135436,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "আর",
+          "startMs": 135436,
+          "endMs": 135618,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "speed",
+          "startMs": 135618,
+          "endMs": 136073,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "দুইটাই",
+          "startMs": 136073,
+          "endMs": 136619,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "চাই।",
+          "startMs": 136619,
+          "endMs": 136983,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 43,
+      "actId": 6,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 137503,
+        "endMs": 139232,
+        "startSrt": "00:02:17,503",
+        "endSrt": "00:02:19,232"
+      },
+      "originalSrtWindow": {
+        "startMs": 164592,
+        "endMs": 166824,
+        "startRaw": "00:02:44,592",
+        "endRaw": "00:02:46,824"
+      },
+      "text": "Apple ecosystem is unbeatable.",
+      "speakerPrefixedText": "[Neha]: Apple ecosystem is unbeatable.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "proud",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "apple_ecosystem_devices.png",
+      "performanceNote": "Poised seated posture, confident smile and graceful presentation of the Apple Ecosystem ring.",
+      "listenerNote": "Sojib listens attentively in relaxed posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Apple",
+          "startMs": 137503,
+          "endMs": 137810,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "ecosystem",
+          "startMs": 137810,
+          "endMs": 138361,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "is",
+          "startMs": 138361,
+          "endMs": 138484,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "unbeatable.",
+          "startMs": 138484,
+          "endMs": 139232,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 44,
+      "actId": 6,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 139659,
+        "endMs": 143601,
+        "startSrt": "00:02:19,659",
+        "endSrt": "00:02:23,601"
+      },
+      "originalSrtWindow": {
+        "startMs": 167016,
+        "endMs": 170352,
+        "startRaw": "00:02:47,016",
+        "endRaw": "00:02:50,352"
+      },
+      "text": "iPhone, MacBook, AirPods—সব একসাথে sync হয় effortlessly.",
+      "speakerPrefixedText": "[Neha]: iPhone, MacBook, AirPods—সব একসাথে sync হয় effortlessly.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "finger_count_beat",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "focus_neha_right",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "apple_ecosystem_devices.png",
+      "performanceNote": "Smooth continuation gesturing across \"iPhone, MacBook, AirPods—সব একসাথে sync\".",
+      "listenerNote": "Sojib watches the ecosystem visual, nodding lightly with mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone,",
+          "startMs": 139659,
+          "endMs": 140262,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "MacBook,",
+          "startMs": 140262,
+          "endMs": 140939,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "AirPods—সব",
+          "startMs": 140939,
+          "endMs": 141601,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "একসাথে",
+          "startMs": 141601,
+          "endMs": 142042,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "sync",
+          "startMs": 142042,
+          "endMs": 142336,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "হয়",
+          "startMs": 142336,
+          "endMs": 142557,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "effortlessly.",
+          "startMs": 142557,
+          "endMs": 143601,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 45,
+      "actId": 6,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 144042,
+        "endMs": 147003,
+        "startSrt": "00:02:24,042",
+        "endSrt": "00:02:27,003"
+      },
+      "originalSrtWindow": {
+        "startMs": 170544,
+        "endMs": 172944,
+        "startRaw": "00:02:50,544",
+        "endRaw": "00:02:52,944"
+      },
+      "text": "AirDrop, iMessage, FaceTime—pure luxury.",
+      "speakerPrefixedText": "[Neha]: AirDrop, iMessage, FaceTime—pure luxury.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "playful",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "apple_ecosystem_devices.png",
+      "performanceNote": "Subtle head tilt and warm confident smile on \"AirDrop, iMessage, FaceTime—pure luxury\".",
+      "listenerNote": "Sojib smiles and leans in slightly to counter with Android freedom.",
+      "wordLipSyncTimings": [
+        {
+          "word": "AirDrop,",
+          "startMs": 144042,
+          "endMs": 144730,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "iMessage,",
+          "startMs": 144730,
+          "endMs": 145493,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "FaceTime—pure",
+          "startMs": 145493,
+          "endMs": 146390,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "luxury.",
+          "startMs": 146390,
+          "endMs": 147003,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 46,
+      "actId": 6,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 147698,
+        "endMs": 149417,
+        "startSrt": "00:02:27,698",
+        "endSrt": "00:02:29,417"
+      },
+      "originalSrtWindow": {
+        "startMs": 173184,
+        "endMs": 175200,
+        "startRaw": "00:02:53,184",
+        "endRaw": "00:02:55,200"
+      },
+      "text": "But Android মানে freedom, ভাই।",
+      "speakerPrefixedText": "[Sojib]: But Android মানে freedom, ভাই।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "energetic",
+      "listenerEmotion": "playful",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Natural one-hand explanatory gesture and warm relatable expression on \"Android মানে freedom, ভাই\".",
+      "listenerNote": "Neha listens in a relaxed seated posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 147698,
+          "endMs": 147888,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 147888,
+          "endMs": 148330,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "মানে",
+          "startMs": 148330,
+          "endMs": 148583,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "freedom,",
+          "startMs": 148583,
+          "endMs": 149164,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "ভাই।",
+          "startMs": 149164,
+          "endMs": 149417,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 47,
+      "actId": 6,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 149771,
+        "endMs": 152893,
+        "startSrt": "00:02:29,771",
+        "endSrt": "00:02:32,893"
+      },
+      "originalSrtWindow": {
+        "startMs": 175392,
+        "endMs": 179400,
+        "startRaw": "00:02:55,392",
+        "endRaw": "00:02:59,400"
+      },
+      "text": "আমি চাইলে যেকোনো ফোনে file পাঠাতে পারি, customize করতে পারি,",
+      "speakerPrefixedText": "[Sojib]: আমি চাইলে যেকোনো ফোনে file পাঠাতে পারি, customize করতে পারি,",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "confident",
+      "listenerEmotion": "confident",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "google_ecosystem_devices.png",
+      "performanceNote": "Smooth phrase continuation pointing toward the universal file-sharing visual.",
+      "listenerNote": "Neha watches attentively with a subtle head tilt, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আমি",
+          "startMs": 149771,
+          "endMs": 149946,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "চাইলে",
+          "startMs": 149946,
+          "endMs": 150239,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "যেকোনো",
+          "startMs": 150239,
+          "endMs": 150590,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "ফোনে",
+          "startMs": 150590,
+          "endMs": 150823,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "file",
+          "startMs": 150823,
+          "endMs": 151057,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "পাঠাতে",
+          "startMs": 151057,
+          "endMs": 151408,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পারি,",
+          "startMs": 151408,
+          "endMs": 151770,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "customize",
+          "startMs": 151770,
+          "endMs": 152297,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "করতে",
+          "startMs": 152297,
+          "endMs": 152531,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পারি,",
+          "startMs": 152531,
+          "endMs": 152893,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 48,
+      "actId": 6,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 153227,
+        "endMs": 155526,
+        "startSrt": "00:02:33,227",
+        "endSrt": "00:02:35,526"
+      },
+      "originalSrtWindow": {
+        "startMs": 179592,
+        "endMs": 181872,
+        "startRaw": "00:02:59,592",
+        "endRaw": "00:03:01,872"
+      },
+      "text": "আর Google ecosystem তো everywhere.",
+      "speakerPrefixedText": "[Sojib]: আর Google ecosystem তো everywhere.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "google_ecosystem_devices.png",
+      "performanceNote": "Open two-hand gesture matching \"Google ecosystem তো everywhere\" with smooth settle.",
+      "listenerNote": "Neha smiles playfully, ready with her \"But admit it\" tease.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 153227,
+          "endMs": 153374,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Google",
+          "startMs": 153374,
+          "endMs": 153816,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "ecosystem",
+          "startMs": 153816,
+          "endMs": 154480,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "তো",
+          "startMs": 154480,
+          "endMs": 154627,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "everywhere.",
+          "startMs": 154627,
+          "endMs": 155526,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 49,
+      "actId": 6,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 155840,
+        "endMs": 159329,
+        "startSrt": "00:02:35,840",
+        "endSrt": "00:02:39,329"
+      },
+      "originalSrtWindow": {
+        "startMs": 182064,
+        "endMs": 184704,
+        "startRaw": "00:03:02,064",
+        "endRaw": "00:03:04,704"
+      },
+      "text": "But admit it, iPhone looks more premium overall.",
+      "speakerPrefixedText": "[Neha]: But admit it, iPhone looks more premium overall.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "witty_smirk_lean",
+      "emotion": "playful",
+      "listenerEmotion": "laughing",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Playful teasing lean, raised eyebrow and confident smile on \"But admit it, iPhone looks more premium overall\".",
+      "listenerNote": "Sojib smiles and chuckles lightly in acknowledgment, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 155840,
+          "endMs": 156081,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "admit",
+          "startMs": 156081,
+          "endMs": 156483,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "it,",
+          "startMs": 156483,
+          "endMs": 156821,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 156821,
+          "endMs": 157303,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "looks",
+          "startMs": 157303,
+          "endMs": 157705,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "more",
+          "startMs": 157705,
+          "endMs": 158027,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "premium",
+          "startMs": 158027,
+          "endMs": 158589,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "overall.",
+          "startMs": 158589,
+          "endMs": 159329,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 50,
+      "actId": 6,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 160739,
+        "endMs": 164404,
+        "startSrt": "00:02:40,739",
+        "endSrt": "00:02:44,404"
+      },
+      "originalSrtWindow": {
+        "startMs": 184896,
+        "endMs": 187656,
+        "startRaw": "00:03:04,896",
+        "endRaw": "00:03:07,656"
+      },
+      "text": "হ্যাঁ, দেখতে সুন্দর, but Android ব্যবহার করা satisfying.",
+      "speakerPrefixedText": "[Sojib]: হ্যাঁ, দেখতে সুন্দর, but Android ব্যবহার করা satisfying.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "laughing",
+      "listenerEmotion": "playful",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Brief natural chuckle and nod on \"হ্যাঁ, দেখতে সুন্দর\", then grounded one-hand emphasis on \"Android ব্যবহার করা satisfying\".",
+      "listenerNote": "Neha smiles warmly at the concession, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "হ্যাঁ,",
+          "startMs": 160739,
+          "endMs": 161241,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "দেখতে",
+          "startMs": 161241,
+          "endMs": 161589,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "সুন্দর,",
+          "startMs": 161589,
+          "endMs": 162160,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "but",
+          "startMs": 162160,
+          "endMs": 162369,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 162369,
+          "endMs": 162857,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "ব্যবহার",
+          "startMs": 162857,
+          "endMs": 163345,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "করা",
+          "startMs": 163345,
+          "endMs": 163554,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "satisfying.",
+          "startMs": 163554,
+          "endMs": 164404,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 51,
+      "actId": 7,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 165257,
+        "endMs": 167279,
+        "startSrt": "00:02:45,257",
+        "endSrt": "00:02:47,279"
+      },
+      "originalSrtWindow": {
+        "startMs": 187848,
+        "endMs": 189696,
+        "startRaw": "00:03:07,848",
+        "endRaw": "00:03:09,696"
+      },
+      "text": "iPhone দামি, but worth it.",
+      "speakerPrefixedText": "[Neha]: iPhone দামি, but worth it.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_neha_right",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Honest head nod on \"iPhone দামি\", then confident hand emphasis on \"but worth it\".",
+      "listenerNote": "Sojib listens attentively with relaxed shoulders, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "iPhone",
+          "startMs": 165257,
+          "endMs": 165754,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "দামি,",
+          "startMs": 165754,
+          "endMs": 166268,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "but",
+          "startMs": 166268,
+          "endMs": 166517,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "worth",
+          "startMs": 166517,
+          "endMs": 166931,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "it.",
+          "startMs": 166931,
+          "endMs": 167279,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 52,
+      "actId": 7,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 167523,
+        "endMs": 172980,
+        "startSrt": "00:02:47,523",
+        "endSrt": "00:02:52,980"
+      },
+      "originalSrtWindow": {
+        "startMs": 189888,
+        "endMs": 193584,
+        "startRaw": "00:03:09,888",
+        "endRaw": "00:03:13,584"
+      },
+      "text": "Long updates, smooth performance, resale value—সব একসাথে পাবে।",
+      "speakerPrefixedText": "[Neha]: Long updates, smooth performance, resale value—সব একসাথে পাবে।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "finger_count_beat",
+      "emotion": "proud",
+      "listenerEmotion": "confident",
+      "camera": "focus_neha_right",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "iphone_hero_cutout.png",
+      "performanceNote": "Continuous phrase flow counting \"Long updates, smooth performance, resale value\".",
+      "listenerNote": "Sojib nods thoughtfully, preparing his value-for-money rebuttal.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Long",
+          "startMs": 167523,
+          "endMs": 167910,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "updates,",
+          "startMs": 167910,
+          "endMs": 168800,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "smooth",
+          "startMs": 168800,
+          "endMs": 169381,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "performance,",
+          "startMs": 169381,
+          "endMs": 170658,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "resale",
+          "startMs": 170658,
+          "endMs": 171238,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "value—সব",
+          "startMs": 171238,
+          "endMs": 171916,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "একসাথে",
+          "startMs": 171916,
+          "endMs": 172496,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পাবে।",
+          "startMs": 172496,
+          "endMs": 172980,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 53,
+      "actId": 7,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 173933,
+        "endMs": 176345,
+        "startSrt": "00:02:53,933",
+        "endSrt": "00:02:56,345"
+      },
+      "originalSrtWindow": {
+        "startMs": 193776,
+        "endMs": 196320,
+        "startRaw": "00:03:13,776",
+        "endRaw": "00:03:16,320"
+      },
+      "text": "But Android gives more features at less price.",
+      "speakerPrefixedText": "[Sojib]: But Android gives more features at less price.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_product_visual",
+      "emotion": "energetic",
+      "listenerEmotion": "skeptical",
+      "camera": "focus_sojib_left",
+      "stagingMode": "studio_dof_cutout",
+      "customPngAsset": "android_curved_cutout.png",
+      "performanceNote": "Natural one-hand gesture toward the Android cutout on \"more features at less price\".",
+      "listenerNote": "Neha listens in poised seated posture, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 173933,
+          "endMs": 174113,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 174113,
+          "endMs": 174533,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "gives",
+          "startMs": 174533,
+          "endMs": 174833,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "more",
+          "startMs": 174833,
+          "endMs": 175073,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "features",
+          "startMs": 175073,
+          "endMs": 175553,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "at",
+          "startMs": 175553,
+          "endMs": 175673,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "less",
+          "startMs": 175673,
+          "endMs": 175913,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "price.",
+          "startMs": 175913,
+          "endMs": 176345,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 54,
+      "actId": 7,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 176495,
+        "endMs": 179900,
+        "startSrt": "00:02:56,495",
+        "endSrt": "00:02:59,900"
+      },
+      "originalSrtWindow": {
+        "startMs": 196512,
+        "endMs": 199224,
+        "startRaw": "00:03:16,512",
+        "endRaw": "00:03:19,224"
+      },
+      "text": "Budget থেকে flagship, সব বাজেটের জন্য কিছু না কিছু আছে।",
+      "speakerPrefixedText": "[Sojib]: Budget থেকে flagship, সব বাজেটের জন্য কিছু না কিছু আছে।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "one_hand_explain",
+      "emotion": "confident",
+      "listenerEmotion": "playful",
+      "camera": "split_vs_battle",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": "android_curved_cutout.png",
+      "performanceNote": "Smooth continuation with a progressive hand sweep from \"Budget থেকে flagship\".",
+      "listenerNote": "Neha nods softly with a warm smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Budget",
+          "startMs": 176495,
+          "endMs": 176928,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "থেকে",
+          "startMs": 176928,
+          "endMs": 177216,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "flagship,",
+          "startMs": 177216,
+          "endMs": 177952,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "সব",
+          "startMs": 177952,
+          "endMs": 178097,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "বাজেটের",
+          "startMs": 178097,
+          "endMs": 178601,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "জন্য",
+          "startMs": 178601,
+          "endMs": 178890,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কিছু",
+          "startMs": 178890,
+          "endMs": 179179,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "না",
+          "startMs": 179179,
+          "endMs": 179323,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কিছু",
+          "startMs": 179323,
+          "endMs": 179611,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আছে।",
+          "startMs": 179611,
+          "endMs": 179900,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 55,
+      "actId": 7,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 180865,
+        "endMs": 183753,
+        "startSrt": "00:03:00,865",
+        "endSrt": "00:03:03,753"
+      },
+      "originalSrtWindow": {
+        "startMs": 199488,
+        "endMs": 201504,
+        "startRaw": "00:03:19,488",
+        "endRaw": "00:03:21,504"
+      },
+      "text": "But still, owning an iPhone feels special.",
+      "speakerPrefixedText": "[Neha]: But still, owning an iPhone feels special.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "point_self_chest",
+      "emotion": "proud",
+      "listenerEmotion": "playful",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Graceful hand near chest and warm proud smile on \"owning an iPhone feels special\".",
+      "listenerNote": "Sojib grins confidently, ready to deliver his signature autonomy line.",
+      "wordLipSyncTimings": [
+        {
+          "word": "But",
+          "startMs": 180865,
+          "endMs": 181091,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "still,",
+          "startMs": 181091,
+          "endMs": 181632,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "owning",
+          "startMs": 181632,
+          "endMs": 182083,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "an",
+          "startMs": 182083,
+          "endMs": 182234,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 182234,
+          "endMs": 182685,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "feels",
+          "startMs": 182685,
+          "endMs": 183061,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "special.",
+          "startMs": 183061,
+          "endMs": 183753,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 56,
+      "actId": 7,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 184455,
+        "endMs": 188419,
+        "startSrt": "00:03:04,455",
+        "endSrt": "00:03:08,419"
+      },
+      "originalSrtWindow": {
+        "startMs": 201696,
+        "endMs": 205344,
+        "startRaw": "00:03:21,696",
+        "endRaw": "00:03:25,344"
+      },
+      "text": "আর Android use করলে মনে হয়, I control my phone, not Apple.",
+      "speakerPrefixedText": "[Sojib]: আর Android use করলে মনে হয়, I control my phone, not Apple.",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "point_self_chest",
+      "emotion": "proud",
+      "listenerEmotion": "surprised",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "fullscreen_editorial",
+      "customPngAsset": null,
+      "performanceNote": "Strong self-point and decisive forward lean on \"I control my phone, not Apple\".",
+      "listenerNote": "Neha perks up with a playful spark of an idea, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 184455,
+          "endMs": 184606,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 184606,
+          "endMs": 185133,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "use",
+          "startMs": 185133,
+          "endMs": 185359,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "করলে",
+          "startMs": 185359,
+          "endMs": 185661,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "মনে",
+          "startMs": 185661,
+          "endMs": 185887,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "হয়,",
+          "startMs": 185887,
+          "endMs": 186279,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "I",
+          "startMs": 186279,
+          "endMs": 186429,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "control",
+          "startMs": 186429,
+          "endMs": 186957,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "my",
+          "startMs": 186957,
+          "endMs": 187108,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "phone,",
+          "startMs": 187108,
+          "endMs": 187650,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "not",
+          "startMs": 187650,
+          "endMs": 187876,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "Apple.",
+          "startMs": 187876,
+          "endMs": 188419,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 57,
+      "actId": 8,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 189235,
+        "endMs": 191808,
+        "startSrt": "00:03:09,235",
+        "endSrt": "00:03:11,808"
+      },
+      "originalSrtWindow": {
+        "startMs": 205536,
+        "endMs": 207504,
+        "startRaw": "00:03:25,536",
+        "endRaw": "00:03:27,504"
+      },
+      "text": "Okay, idea: let's switch phones for a day.",
+      "speakerPrefixedText": "[Neha]: Okay, idea: let's switch phones for a day.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "one_hand_explain",
+      "emotion": "playful",
+      "listenerEmotion": "surprised",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Playful animated eyebrow lift and lively hand gesture proposing \"let's switch phones for a day\".",
+      "listenerNote": "Sojib leans in with an intrigued, amused grin, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Okay,",
+          "startMs": 189235,
+          "endMs": 189648,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "idea:",
+          "startMs": 189648,
+          "endMs": 190062,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "let's",
+          "startMs": 190062,
+          "endMs": 190328,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "switch",
+          "startMs": 190328,
+          "endMs": 190728,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "phones",
+          "startMs": 190728,
+          "endMs": 191128,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "for",
+          "startMs": 191128,
+          "endMs": 191328,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "a",
+          "startMs": 191328,
+          "endMs": 191461,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "day.",
+          "startMs": 191461,
+          "endMs": 191808,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 58,
+      "actId": 8,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 192126,
+        "endMs": 194733,
+        "startSrt": "00:03:12,126",
+        "endSrt": "00:03:14,733"
+      },
+      "originalSrtWindow": {
+        "startMs": 207720,
+        "endMs": 209856,
+        "startRaw": "00:03:27,720",
+        "endRaw": "00:03:29,856"
+      },
+      "text": "তুমি আমার iPhone use করো, আমি তোমার Android.",
+      "speakerPrefixedText": "[Neha]: তুমি আমার iPhone use করো, আমি তোমার Android.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "swap_phone_reach",
+      "emotion": "playful",
+      "listenerEmotion": "laughing",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Reaches naturally across the studio desk handing her iPhone to Sojib.",
+      "listenerNote": "Sojib reaches across the desk to exchange his Android phone with a wide grin, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "তুমি",
+          "startMs": 192126,
+          "endMs": 192391,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমার",
+          "startMs": 192391,
+          "endMs": 192655,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 192655,
+          "endMs": 193052,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "use",
+          "startMs": 193052,
+          "endMs": 193251,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "করো,",
+          "startMs": 193251,
+          "endMs": 193595,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমি",
+          "startMs": 193595,
+          "endMs": 193793,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "তোমার",
+          "startMs": 193793,
+          "endMs": 194124,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android.",
+          "startMs": 194124,
+          "endMs": 194733,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 59,
+      "actId": 8,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 195980,
+        "endMs": 199294,
+        "startSrt": "00:03:15,980",
+        "endSrt": "00:03:19,294"
+      },
+      "originalSrtWindow": {
+        "startMs": 210072,
+        "endMs": 213216,
+        "startRaw": "00:03:30,072",
+        "endRaw": "00:03:33,216"
+      },
+      "text": "Deal. কিন্তু দেখবা, তুমি charger খুঁজে বের করতে পারবা না।",
+      "speakerPrefixedText": "[Sojib]: Deal. কিন্তু দেখবা, তুমি charger খুঁজে বের করতে পারবা না।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "laughing",
+      "listenerEmotion": "laughing",
+      "camera": "close_reaction_sojib",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Holding the swapped iPhone, laughs naturally and points teasingly at Neha on \"charger খুঁজে বের করতে পারবা না\".",
+      "listenerNote": "Neha holds the swapped Android and laughs with closed mouth.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Deal.",
+          "startMs": 195980,
+          "endMs": 196388,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "কিন্তু",
+          "startMs": 196388,
+          "endMs": 196782,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "দেখবা,",
+          "startMs": 196782,
+          "endMs": 197256,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "তুমি",
+          "startMs": 197256,
+          "endMs": 197519,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "charger",
+          "startMs": 197519,
+          "endMs": 197979,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "খুঁজে",
+          "startMs": 197979,
+          "endMs": 198308,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "বের",
+          "startMs": 198308,
+          "endMs": 198505,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "করতে",
+          "startMs": 198505,
+          "endMs": 198768,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পারবা",
+          "startMs": 198768,
+          "endMs": 199097,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "না।",
+          "startMs": 199097,
+          "endMs": 199294,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 60,
+      "actId": 8,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 201011,
+        "endMs": 202748,
+        "startSrt": "00:03:21,011",
+        "endSrt": "00:03:22,748"
+      },
+      "originalSrtWindow": {
+        "startMs": 213408,
+        "endMs": 214968,
+        "startRaw": "00:03:33,408",
+        "endRaw": "00:03:34,968"
+      },
+      "text": "আর তুমি AirDrop খুঁজে পাবে না।",
+      "speakerPrefixedText": "[Neha]: আর তুমি AirDrop খুঁজে পাবে না।",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "humorous_eyeroll_laugh",
+      "emotion": "laughing",
+      "listenerEmotion": "laughing",
+      "camera": "close_reaction_neha",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Holding the swapped Android, laughs and teases Sojib right back on \"আর তুমি AirDrop খুঁজে পাবে না\".",
+      "listenerNote": "Sojib laughs and nods with closed mouth.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 201011,
+          "endMs": 201150,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "তুমি",
+          "startMs": 201150,
+          "endMs": 201428,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "AirDrop",
+          "startMs": 201428,
+          "endMs": 201914,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "খুঁজে",
+          "startMs": 201914,
+          "endMs": 202262,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "পাবে",
+          "startMs": 202262,
+          "endMs": 202540,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "না।",
+          "startMs": 202540,
+          "endMs": 202748,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 61,
+      "actId": 8,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 203825,
+        "endMs": 205188,
+        "startSrt": "00:03:23,825",
+        "endSrt": "00:03:25,188"
+      },
+      "originalSrtWindow": {
+        "startMs": 215184,
+        "endMs": 216864,
+        "startRaw": "00:03:35,184",
+        "endRaw": "00:03:36,864"
+      },
+      "text": "Let's see কে আগে give up করে।",
+      "speakerPrefixedText": "[Sojib]: Let's see কে আগে give up করে।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "playful",
+      "listenerEmotion": "playful",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Friendly competitive forward lean and confident smile on \"Let's see কে আগে give up করে\".",
+      "listenerNote": "Neha exchanges a competitive, playful look with Sojib, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Let's",
+          "startMs": 203825,
+          "endMs": 204073,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "see",
+          "startMs": 204073,
+          "endMs": 204259,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কে",
+          "startMs": 204259,
+          "endMs": 204383,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আগে",
+          "startMs": 204383,
+          "endMs": 204568,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "give",
+          "startMs": 204568,
+          "endMs": 204816,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "up",
+          "startMs": 204816,
+          "endMs": 204940,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "করে।",
+          "startMs": 204940,
+          "endMs": 205188,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 62,
+      "actId": 9,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 206791,
+        "endMs": 212682,
+        "startSrt": "00:03:26,791",
+        "endSrt": "00:03:32,682"
+      },
+      "originalSrtWindow": {
+        "startMs": 217056,
+        "endMs": 219696,
+        "startRaw": "00:03:37,056",
+        "endRaw": "00:03:39,696"
+      },
+      "text": "So, I still believe iPhone wins, because perfection has no alternative.",
+      "speakerPrefixedText": "[Neha]: So, I still believe iPhone wins, because perfection has no alternative.",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "graceful_present",
+      "emotion": "proud",
+      "listenerEmotion": "confident",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Poised final summary gesture and confident smile on \"perfection has no alternative\".",
+      "listenerNote": "Sojib listens respectfully with a warm co-host smile, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "So,",
+          "startMs": 206791,
+          "endMs": 207168,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "I",
+          "startMs": 207168,
+          "endMs": 207348,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "still",
+          "startMs": 207348,
+          "endMs": 207797,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "believe",
+          "startMs": 207797,
+          "endMs": 208425,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "iPhone",
+          "startMs": 208425,
+          "endMs": 208964,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "wins,",
+          "startMs": 208964,
+          "endMs": 209521,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "because",
+          "startMs": 209521,
+          "endMs": 210150,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "perfection",
+          "startMs": 210150,
+          "endMs": 211048,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "has",
+          "startMs": 211048,
+          "endMs": 211317,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "no",
+          "startMs": 211317,
+          "endMs": 211497,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "alternative.",
+          "startMs": 211497,
+          "endMs": 212682,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 63,
+      "actId": 9,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 213291,
+        "endMs": 216887,
+        "startSrt": "00:03:33,291",
+        "endSrt": "00:03:36,887"
+      },
+      "originalSrtWindow": {
+        "startMs": 219936,
+        "endMs": 221760,
+        "startRaw": "00:03:39,936",
+        "endRaw": "00:03:41,760"
+      },
+      "text": "আর আমি বলবো Android wins, কারণ freedom-এর কোনো limit নাই।",
+      "speakerPrefixedText": "[Sojib]: আর আমি বলবো Android wins, কারণ freedom-এর কোনো limit নাই।",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "two_hand_emphasis",
+      "emotion": "proud",
+      "listenerEmotion": "confident",
+      "camera": "two_shot_balanced",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Grounded, open two-hand gesture on \"Android wins, কারণ freedom-এর কোনো limit নাই\".",
+      "listenerNote": "Neha smiles warmly toward Sojib and the camera, mouth closed.",
+      "wordLipSyncTimings": [
+        {
+          "word": "আর",
+          "startMs": 213291,
+          "endMs": 213440,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "আমি",
+          "startMs": 213440,
+          "endMs": 213664,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "বলবো",
+          "startMs": 213664,
+          "endMs": 213962,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "Android",
+          "startMs": 213962,
+          "endMs": 214485,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "wins,",
+          "startMs": 214485,
+          "endMs": 214947,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "কারণ",
+          "startMs": 214947,
+          "endMs": 215246,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "freedom-এর",
+          "startMs": 215246,
+          "endMs": 215917,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "কোনো",
+          "startMs": 215917,
+          "endMs": 216216,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "limit",
+          "startMs": 216216,
+          "endMs": 216589,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "নাই।",
+          "startMs": 216589,
+          "endMs": 216887,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        }
+      ]
+    },
+    {
+      "cueId": 64,
+      "actId": 9,
+      "speakerId": "neha",
+      "speakerName": "Neha",
+      "team": "Team iPhone",
+      "lipSyncAudioWindow": {
+        "startMs": 218035,
+        "endMs": 222191,
+        "startSrt": "00:03:38,035",
+        "endSrt": "00:03:42,191"
+      },
+      "originalSrtWindow": {
+        "startMs": 222000,
+        "endMs": 223200,
+        "startRaw": "00:03:42,000",
+        "endRaw": "00:03:43,200"
+      },
+      "text": "Comment করে বলো তুমি কোন side-এ: #iPhone না #Android?",
+      "speakerPrefixedText": "[Neha]: Comment করে বলো তুমি কোন side-এ: #iPhone না #Android?",
+      "activeMouthHost": "neha",
+      "closedMouthListener": "sojib",
+      "gesture": "audience_cta_open",
+      "emotion": "playful",
+      "listenerEmotion": "playful",
+      "camera": "outro_wide",
+      "stagingMode": "studio_debate",
+      "customPngAsset": null,
+      "performanceNote": "Welcoming open-hand invitation to the audience on \"#iPhone না #Android?\".",
+      "listenerNote": "Sojib leans in playfully, ready to interrupt on the final beat.",
+      "wordLipSyncTimings": [
+        {
+          "word": "Comment",
+          "startMs": 218035,
+          "endMs": 218662,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "করে",
+          "startMs": 218662,
+          "endMs": 218931,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "বলো",
+          "startMs": 218931,
+          "endMs": 219199,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "তুমি",
+          "startMs": 219199,
+          "endMs": 219558,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "কোন",
+          "startMs": 219558,
+          "endMs": 219826,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "side-এ:",
+          "startMs": 219826,
+          "endMs": 220471,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "#iPhone",
+          "startMs": 220471,
+          "endMs": 221098,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        },
+        {
+          "word": "না",
+          "startMs": 221098,
+          "endMs": 221277,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "#Android?",
+          "startMs": 221277,
+          "endMs": 222191,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    },
+    {
+      "cueId": 65,
+      "actId": 9,
+      "speakerId": "sojib",
+      "speakerName": "Sojib",
+      "team": "Team Android",
+      "lipSyncAudioWindow": {
+        "startMs": 222764,
+        "endMs": 223750,
+        "startSrt": "00:03:42,764",
+        "endSrt": "00:03:43,750"
+      },
+      "originalSrtWindow": {
+        "startMs": 223200,
+        "endMs": 223680,
+        "startRaw": "00:03:43,200",
+        "endRaw": "00:03:43,680"
+      },
+      "text": "না #Android!",
+      "speakerPrefixedText": "[Sojib]: না #Android!",
+      "activeMouthHost": "sojib",
+      "closedMouthListener": "neha",
+      "gesture": "witty_smirk_lean",
+      "emotion": "laughing",
+      "listenerEmotion": "laughing",
+      "camera": "outro_wide",
+      "stagingMode": "studio_debate",
+      "customPngAsset": "gazi_logo_green.png",
+      "performanceNote": "Quick, energetic playful interruption gesture and wide grin on \"না #Android!\".",
+      "listenerNote": "Neha laughs and shakes her head affectionately with closed mouth as the episode resolves.",
+      "wordLipSyncTimings": [
+        {
+          "word": "না",
+          "startMs": 222764,
+          "endMs": 222926,
+          "isHighlight": false,
+          "emphasisWeight": 0.42
+        },
+        {
+          "word": "#Android!",
+          "startMs": 222926,
+          "endMs": 223750,
+          "isHighlight": true,
+          "emphasisWeight": 1
+        }
+      ]
+    }
+  ],
+  "soundDesignTimeline": [
+    {
+      "eventId": 1,
+      "triggerTimeMs": 261,
+      "srtTriggerTimeMs": 96,
+      "audioTriggerTimeMs": 261,
+      "durationMs": 920,
+      "boundCueIds": [
+        1
+      ],
+      "sfxFile": "logo_reveal.wav",
+      "spokenContext": "Welcome to Gazi Electronics",
+      "visualAction": "Studio logo/background reveal",
+      "suggestedSound": "Soft cinematic whoosh",
+      "description": "00:00.096–00:03.024 / #1 · Soft cinematic whoosh for Gazi Electronics studio reveal",
+      "audioTriggerSrt": "00:00:00,261",
+      "originalSrtTrigger": "00:00:00,096"
+    },
+    {
+      "eventId": 2,
+      "triggerTimeMs": 5430,
+      "srtTriggerTimeMs": 3240,
+      "audioTriggerTimeMs": 5430,
+      "durationMs": 580,
+      "boundCueIds": [
+        2,
+        3
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "Topic introduction",
+      "visualAction": "iPhone vs Android visual reveal",
+      "suggestedSound": "Two restrained impact accents",
+      "description": "00:03.240–00:10.008 / #2–3 · Two restrained impact accents for iPhone vs Android reveal",
+      "audioTriggerSrt": "00:00:05,430",
+      "originalSrtTrigger": "00:00:03,240"
+    },
+    {
+      "eventId": 3,
+      "triggerTimeMs": 7467,
+      "srtTriggerTimeMs": 10272,
+      "audioTriggerTimeMs": 7467,
+      "durationMs": 260,
+      "boundCueIds": [
+        4,
+        5
+      ],
+      "sfxFile": "ui_pop.wav",
+      "spokenContext": "Host introductions",
+      "visualAction": "Each host gets a subtle visual introduction",
+      "suggestedSound": "Soft identity reveal sound",
+      "description": "00:10.272–00:17.784 / #4–5 · Soft identity reveal sound for Sojib & Neha",
+      "audioTriggerSrt": "00:00:07,467",
+      "originalSrtTrigger": "00:00:10,272"
+    },
+    {
+      "eventId": 4,
+      "triggerTimeMs": 14390,
+      "srtTriggerTimeMs": 18000,
+      "audioTriggerTimeMs": 14390,
+      "durationMs": 210,
+      "boundCueIds": [
+        6
+      ],
+      "sfxFile": "ui_pop.wav",
+      "spokenContext": "Neha teases Android",
+      "visualAction": "Neha smiles and gestures confidently",
+      "suggestedSound": "Subtle playful pop",
+      "description": "00:18.000–00:23.928 / #6 · Subtle playful pop as Neha teases Android",
+      "audioTriggerSrt": "00:00:14,390",
+      "originalSrtTrigger": "00:00:18,000"
+    },
+    {
+      "eventId": 5,
+      "triggerTimeMs": 19178,
+      "srtTriggerTimeMs": 24800,
+      "audioTriggerTimeMs": 19178,
+      "durationMs": 320,
+      "boundCueIds": [
+        7,
+        8
+      ],
+      "sfxFile": "comedic_accent.wav",
+      "spokenContext": "Sojib reacts",
+      "visualAction": "Sojib raises eyebrow and leans forward",
+      "suggestedSound": "Short comedic accent",
+      "description": "00:24.800–00:28.560 / #7–8 · Short comedic accent as Sojib raises eyebrow and leans forward",
+      "audioTriggerSrt": "00:00:19,178",
+      "originalSrtTrigger": "00:00:24,800"
+    },
+    {
+      "eventId": 6,
+      "triggerTimeMs": 21719,
+      "srtTriggerTimeMs": 28776,
+      "audioTriggerTimeMs": 21719,
+      "durationMs": 640,
+      "boundCueIds": [
+        9
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "Who wins?",
+      "visualAction": "Dramatic Android vs iPhone title composition",
+      "suggestedSound": "Cinematic impact",
+      "description": "00:28.776–00:34.056 / #9 · Cinematic impact for Android vs iPhone title composition",
+      "audioTriggerSrt": "00:00:21,719",
+      "originalSrtTrigger": "00:00:28,776"
+    },
+    {
+      "eventId": 7,
+      "triggerTimeMs": 25595,
+      "srtTriggerTimeMs": 34320,
+      "audioTriggerTimeMs": 25595,
+      "durationMs": 440,
+      "boundCueIds": [
+        10,
+        11,
+        12
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "spokenContext": "iPhone design",
+      "visualAction": "Premium iPhone product close-up",
+      "suggestedSound": "Elegant reveal whoosh",
+      "description": "00:34.320–00:43.536 / #10–12 · Elegant reveal whoosh for premium iPhone close-up",
+      "audioTriggerSrt": "00:00:25,595",
+      "originalSrtTrigger": "00:00:34,320"
+    },
+    {
+      "eventId": 8,
+      "triggerTimeMs": 39685,
+      "srtTriggerTimeMs": 43824,
+      "audioTriggerTimeMs": 39685,
+      "durationMs": 420,
+      "boundCueIds": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "secondarySfxFile": "ui_pop.wav",
+      "spokenContext": "Android design variety",
+      "visualAction": "Android product variations, curved display and material details",
+      "suggestedSound": "Soft swipes and light UI pops",
+      "description": "00:43.824–00:59.472 / #12–15 · Soft swipes and light UI pops for Android design variety",
+      "audioTriggerSrt": "00:00:39,685",
+      "originalSrtTrigger": "00:00:43,824"
+    },
+    {
+      "eventId": 9,
+      "triggerTimeMs": 45292,
+      "srtTriggerTimeMs": 59688,
+      "audioTriggerTimeMs": 45292,
+      "durationMs": 340,
+      "boundCueIds": [
+        16,
+        17
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "spokenContext": "Class vs freedom",
+      "visualAction": "Visual contrast between the two design philosophies",
+      "suggestedSound": "Short transition whoosh",
+      "description": "00:59.688–01:06.672 / #16–17 · Short transition whoosh for Class vs Freedom",
+      "audioTriggerSrt": "00:00:45,292",
+      "originalSrtTrigger": "00:00:59,688"
+    },
+    {
+      "eventId": 10,
+      "triggerTimeMs": 51241,
+      "srtTriggerTimeMs": 66960,
+      "audioTriggerTimeMs": 51241,
+      "durationMs": 520,
+      "boundCueIds": [
+        18,
+        19,
+        20
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "Performance and chips",
+      "visualAction": "Processor and performance visual reveal",
+      "suggestedSound": "Low electronic impact",
+      "description": "01:06.960–01:16.992 / #18–20 · Low electronic impact for A20 Pro processor reveal",
+      "audioTriggerSrt": "00:00:51,241",
+      "originalSrtTrigger": "00:01:06,960"
+    },
+    {
+      "eventId": 11,
+      "triggerTimeMs": 58914,
+      "srtTriggerTimeMs": 77184,
+      "audioTriggerTimeMs": 58914,
+      "durationMs": 440,
+      "boundCueIds": [
+        20,
+        21
+      ],
+      "sfxFile": "digital_connection.wav",
+      "spokenContext": "Snapdragon and 144Hz",
+      "visualAction": "Animated refresh-rate meter and display visuals",
+      "suggestedSound": "Electronic pulse",
+      "description": "01:17.184–01:27.840 / #20–21 · Electronic pulse for Snapdragon 8 Elite Gen 6 & 144Hz meter",
+      "audioTriggerSrt": "00:00:58,914",
+      "originalSrtTrigger": "00:01:17,184"
+    },
+    {
+      "eventId": 12,
+      "triggerTimeMs": 69544,
+      "srtTriggerTimeMs": 88056,
+      "audioTriggerTimeMs": 69544,
+      "durationMs": 210,
+      "boundCueIds": [
+        22,
+        23,
+        24
+      ],
+      "sfxFile": "ui_click.wav",
+      "spokenContext": "Customization and optimization",
+      "visualAction": "Animated home screen, icons and smooth UI visuals",
+      "suggestedSound": "Subtle interface clicks",
+      "description": "01:28.056–01:42.168 / #22–24 · Subtle interface clicks for home screen & icon customization",
+      "audioTriggerSrt": "00:01:09,544",
+      "originalSrtTrigger": "00:01:28,056"
+    },
+    {
+      "eventId": 13,
+      "triggerTimeMs": 84424,
+      "srtTriggerTimeMs": 102384,
+      "audioTriggerTimeMs": 84424,
+      "durationMs": 450,
+      "boundCueIds": [
+        25,
+        26
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "Control and freedom",
+      "visualAction": "Phone customization visual with kinetic typography",
+      "suggestedSound": "Soft impact",
+      "description": "01:42.384–01:48.960 / #25–26 · Soft impact for kinetic typography: তোমার phone, তোমার rules",
+      "audioTriggerSrt": "00:01:24,424",
+      "originalSrtTrigger": "00:01:42,384"
+    },
+    {
+      "eventId": 14,
+      "triggerTimeMs": 86817,
+      "srtTriggerTimeMs": 109344,
+      "audioTriggerTimeMs": 86817,
+      "durationMs": 360,
+      "boundCueIds": [
+        27,
+        28,
+        29
+      ],
+      "sfxFile": "camera_shutter.wav",
+      "spokenContext": "Camera quality",
+      "visualAction": "Camera lens close-up and cinematic sample imagery",
+      "suggestedSound": "Camera shutter + soft reveal",
+      "description": "01:49.344–01:59.064 / #27–29 · Camera shutter + soft reveal for iPhone camera & Cinematic mode",
+      "audioTriggerSrt": "00:01:26,817",
+      "originalSrtTrigger": "00:01:49,344"
+    },
+    {
+      "eventId": 15,
+      "triggerTimeMs": 93711,
+      "srtTriggerTimeMs": 119280,
+      "audioTriggerTimeMs": 93711,
+      "durationMs": 480,
+      "boundCueIds": [
+        30,
+        31
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "secondarySfxFile": "digital_connection.wav",
+      "spokenContext": "AI camera and zoom",
+      "visualAction": "Night mode, periscope zoom and camera comparison",
+      "suggestedSound": "Zoom sweep + electronic accent",
+      "description": "01:59.280–02:08.856 / #30–31 · Zoom sweep + electronic accent for Periscope zoom",
+      "audioTriggerSrt": "00:01:33,711",
+      "originalSrtTrigger": "00:01:59,280"
+    },
+    {
+      "eventId": 16,
+      "triggerTimeMs": 101808,
+      "srtTriggerTimeMs": 129528,
+      "audioTriggerTimeMs": 101808,
+      "durationMs": 190,
+      "boundCueIds": [
+        32,
+        33,
+        34
+      ],
+      "sfxFile": "ui_click.wav",
+      "spokenContext": "Realistic vs oversharp",
+      "visualAction": "Side-by-side photo detail comparison",
+      "suggestedSound": "Subtle focus click",
+      "description": "02:09.528–02:19.128 / #32–34 · Subtle focus click for side-by-side photo detail comparison",
+      "audioTriggerSrt": "00:01:41,808",
+      "originalSrtTrigger": "00:02:09,528"
+    },
+    {
+      "eventId": 17,
+      "triggerTimeMs": 110715,
+      "srtTriggerTimeMs": 139368,
+      "audioTriggerTimeMs": 110715,
+      "durationMs": 280,
+      "boundCueIds": [
+        35
+      ],
+      "sfxFile": "comedic_accent.wav",
+      "spokenContext": "Beauty vs details",
+      "visualAction": "Playful host reaction",
+      "suggestedSound": "Short comedic accent",
+      "description": "02:19.368–02:23.400 / #35 · Short comedic accent for Neha beauty vs details reaction",
+      "audioTriggerSrt": "00:01:50,715",
+      "originalSrtTrigger": "00:02:19,368"
+    },
+    {
+      "eventId": 18,
+      "triggerTimeMs": 113894,
+      "srtTriggerTimeMs": 143616,
+      "audioTriggerTimeMs": 113894,
+      "durationMs": 360,
+      "boundCueIds": [
+        36,
+        37
+      ],
+      "sfxFile": "digital_connection.wav",
+      "spokenContext": "Battery health",
+      "visualAction": "Battery indicator and battery health visual",
+      "suggestedSound": "Soft electronic tone",
+      "description": "02:23.616–02:29.136 / #36–37 · Soft electronic tone for iPhone battery health visual",
+      "audioTriggerSrt": "00:01:53,894",
+      "originalSrtTrigger": "00:02:23,616"
+    },
+    {
+      "eventId": 19,
+      "triggerTimeMs": 122692,
+      "srtTriggerTimeMs": 149328,
+      "audioTriggerTimeMs": 122692,
+      "durationMs": 650,
+      "boundCueIds": [
+        38,
+        39,
+        40
+      ],
+      "sfxFile": "charging_connect.wav",
+      "spokenContext": "Fast charging",
+      "visualAction": "Charging animation, 100W/120W and USB-C visual",
+      "suggestedSound": "Charging connection + rising electronic sound",
+      "description": "02:29.328–02:37.920 / #38–40 · Charging connection + rising electronic sound for 100W/120W & USB-C",
+      "audioTriggerSrt": "00:02:02,692",
+      "originalSrtTrigger": "00:02:29,328"
+    },
+    {
+      "eventId": 20,
+      "triggerTimeMs": 129518,
+      "srtTriggerTimeMs": 158112,
+      "audioTriggerTimeMs": 129518,
+      "durationMs": 320,
+      "boundCueIds": [
+        41,
+        42
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "spokenContext": "Battery vs power",
+      "visualAction": "Battery comparison and energetic response",
+      "suggestedSound": "Short transition whoosh",
+      "description": "02:38.112–02:44.400 / #41–42 · Short transition whoosh for Battery vs Power",
+      "audioTriggerSrt": "00:02:09,518",
+      "originalSrtTrigger": "00:02:38,112"
+    },
+    {
+      "eventId": 21,
+      "triggerTimeMs": 137503,
+      "srtTriggerTimeMs": 164592,
+      "audioTriggerTimeMs": 137503,
+      "durationMs": 460,
+      "boundCueIds": [
+        43,
+        44,
+        45
+      ],
+      "sfxFile": "digital_connection.wav",
+      "spokenContext": "Apple ecosystem",
+      "visualAction": "iPhone, MacBook and AirPods connecting visually",
+      "suggestedSound": "Soft connection tones",
+      "description": "02:44.592–02:52.944 / #43–45 · Soft connection tones for Apple ecosystem continuity",
+      "audioTriggerSrt": "00:02:17,503",
+      "originalSrtTrigger": "00:02:44,592"
+    },
+    {
+      "eventId": 22,
+      "triggerTimeMs": 147698,
+      "srtTriggerTimeMs": 173184,
+      "audioTriggerTimeMs": 147698,
+      "durationMs": 420,
+      "boundCueIds": [
+        46,
+        47,
+        48
+      ],
+      "sfxFile": "soft_whoosh.wav",
+      "secondarySfxFile": "digital_connection.wav",
+      "spokenContext": "Android freedom",
+      "visualAction": "Cross-device file sharing and Google ecosystem",
+      "suggestedSound": "Digital swipe and connection sound",
+      "description": "02:53.184–03:01.872 / #46–48 · Digital swipe and connection sound for Google ecosystem",
+      "audioTriggerSrt": "00:02:27,698",
+      "originalSrtTrigger": "00:02:53,184"
+    },
+    {
+      "eventId": 23,
+      "triggerTimeMs": 155840,
+      "srtTriggerTimeMs": 182064,
+      "audioTriggerTimeMs": 155840,
+      "durationMs": 240,
+      "boundCueIds": [
+        49,
+        50
+      ],
+      "sfxFile": "ui_pop.wav",
+      "spokenContext": "Premium vs satisfying",
+      "visualAction": "Two product visuals with expressive host reactions",
+      "suggestedSound": "Subtle transition accent",
+      "description": "03:02.064–03:07.656 / #49–50 · Subtle transition accent for Premium vs Satisfying",
+      "audioTriggerSrt": "00:02:35,840",
+      "originalSrtTrigger": "00:03:02,064"
+    },
+    {
+      "eventId": 24,
+      "triggerTimeMs": 165257,
+      "srtTriggerTimeMs": 187848,
+      "audioTriggerTimeMs": 165257,
+      "durationMs": 460,
+      "boundCueIds": [
+        51,
+        52
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "iPhone value",
+      "visualAction": "Premium phone, resale value and update visuals",
+      "suggestedSound": "Restrained cinematic accent",
+      "description": "03:07.848–03:13.584 / #51–52 · Restrained cinematic accent for iPhone resale value & updates",
+      "audioTriggerSrt": "00:02:45,257",
+      "originalSrtTrigger": "00:03:07,848"
+    },
+    {
+      "eventId": 25,
+      "triggerTimeMs": 173933,
+      "srtTriggerTimeMs": 193776,
+      "audioTriggerTimeMs": 173933,
+      "durationMs": 320,
+      "boundCueIds": [
+        53,
+        54
+      ],
+      "sfxFile": "ui_pop.wav",
+      "spokenContext": "Android price range",
+      "visualAction": "Budget to flagship product progression",
+      "suggestedSound": "Light ascending UI sounds",
+      "description": "03:13.776–03:19.224 / #53–54 · Light ascending UI sounds for Budget-to-Flagship tiers",
+      "audioTriggerSrt": "00:02:53,933",
+      "originalSrtTrigger": "00:03:13,776"
+    },
+    {
+      "eventId": 26,
+      "triggerTimeMs": 184455,
+      "srtTriggerTimeMs": 199488,
+      "audioTriggerTimeMs": 184455,
+      "durationMs": 480,
+      "boundCueIds": [
+        55,
+        56
+      ],
+      "sfxFile": "cinematic_impact.wav",
+      "spokenContext": "Owning and controlling a phone",
+      "visualAction": "Host expressions and product close-ups",
+      "suggestedSound": "Subtle emphasis impact",
+      "description": "03:19.488–03:25.344 / #55–56 · Subtle emphasis impact for \"I control my phone, not Apple\"",
+      "audioTriggerSrt": "00:03:04,455",
+      "originalSrtTrigger": "00:03:19,488"
+    },
+    {
+      "eventId": 27,
+      "triggerTimeMs": 189235,
+      "srtTriggerTimeMs": 205536,
+      "audioTriggerTimeMs": 189235,
+      "durationMs": 460,
+      "boundCueIds": [
+        57,
+        58
+      ],
+      "sfxFile": "comedic_accent.wav",
+      "secondarySfxFile": "soft_whoosh.wav",
+      "spokenContext": "Phone swap challenge",
+      "visualAction": "Both hosts exchange phones across the desk",
+      "suggestedSound": "Comedic swipe / whoosh",
+      "description": "03:25.536–03:29.856 / #57–58 · Comedic swipe / whoosh as hosts exchange phones across desk",
+      "audioTriggerSrt": "00:03:09,235",
+      "originalSrtTrigger": "00:03:25,536"
+    },
+    {
+      "eventId": 28,
+      "triggerTimeMs": 195980,
+      "srtTriggerTimeMs": 210072,
+      "audioTriggerTimeMs": 195980,
+      "durationMs": 240,
+      "boundCueIds": [
+        59,
+        60
+      ],
+      "sfxFile": "ui_pop.wav",
+      "spokenContext": "Charger vs AirDrop joke",
+      "visualAction": "Charger and AirDrop visual gag",
+      "suggestedSound": "Two short playful UI accents",
+      "description": "03:30.072–03:34.968 / #59–60 · Two short playful UI accents for Charger & AirDrop gags",
+      "audioTriggerSrt": "00:03:15,980",
+      "originalSrtTrigger": "00:03:30,072"
+    },
+    {
+      "eventId": 29,
+      "triggerTimeMs": 203825,
+      "srtTriggerTimeMs": 215184,
+      "audioTriggerTimeMs": 203825,
+      "durationMs": 300,
+      "boundCueIds": [
+        61
+      ],
+      "sfxFile": "comedic_accent.wav",
+      "spokenContext": "Who gives up first?",
+      "visualAction": "Hosts look at each other and react",
+      "suggestedSound": "Short suspense accent",
+      "description": "03:35.184–03:36.864 / #61 · Short suspense accent as hosts look at each other",
+      "audioTriggerSrt": "00:03:23,825",
+      "originalSrtTrigger": "00:03:35,184"
+    },
+    {
+      "eventId": 30,
+      "triggerTimeMs": 206791,
+      "srtTriggerTimeMs": 217056,
+      "audioTriggerTimeMs": 206791,
+      "durationMs": 820,
+      "boundCueIds": [
+        62,
+        63
+      ],
+      "sfxFile": "final_reveal.wav",
+      "spokenContext": "Final verdict",
+      "visualAction": "Cinematic split composition and final host reactions",
+      "suggestedSound": "Subtle dramatic music rise",
+      "description": "03:37.056–03:41.760 / #62–63 · Subtle dramatic music rise for final verdict",
+      "audioTriggerSrt": "00:03:26,791",
+      "originalSrtTrigger": "00:03:37,056"
+    },
+    {
+      "eventId": 31,
+      "triggerTimeMs": 218035,
+      "srtTriggerTimeMs": 222000,
+      "audioTriggerTimeMs": 218035,
+      "durationMs": 750,
+      "boundCueIds": [
+        64,
+        65
+      ],
+      "sfxFile": "final_reveal.wav",
+      "spokenContext": "Audience CTA and Sojib's final interruption",
+      "visualAction": "Audience vote visual and quick reaction from Sojib",
+      "suggestedSound": "Short final impact, then clean ending",
+      "description": "03:42.000–03:43.680 / #64–65 · Short final impact for #iPhone vs #Android CTA & clean ending",
+      "audioTriggerSrt": "00:03:38,035",
+      "originalSrtTrigger": "00:03:42,000"
+    }
+  ]
+}
